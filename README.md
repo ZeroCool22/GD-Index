@@ -1,3 +1,5 @@
+<p align="center"><img width="800" height="234" alt="GD-Index_GitHub_readme_banner_e8968d06" src="https://github.com/user-attachments/assets/0c396746-54c1-44d6-b663-48dffdac23c9" /></p>
+
 # GD-Index (Cloudflare Workers + Google Drive API v3)
 
 <p align="left">
