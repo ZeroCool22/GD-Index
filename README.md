@@ -12,19 +12,19 @@
 
 Modern **Google Drive Index** running 100% serverless on **Cloudflare Workers**, featuring a **Cyberpunk Orange HUD** interface, `Range` streaming, `.m3u` playlist launcher for VLC/MPV/PotPlayer, grid image thumbnails, **ES / EN** language toggle, and **AES-GCM** encrypted share links.
 
-### Features
+### ✨ Features
 
-- **100% Serverless on Cloudflare Workers:** no VPS, no local server running on your PC, free up to 100,000 requests/day.
-- **Privacy & Security:**
-  - Optional **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protecting the index, folders, and search.
-  - **AES-GCM Encrypted Share Links (`/s/<token>`):** anyone with a share link can preview or download **only that specific file** without logging in, while remaining blocked from the rest of your Drive.
-- **Streaming & Downloads:**
-  - Full `Range` header support (video seeking and multi-connection download managers like IDM/JDownloader/FDM).
-  - On-the-fly `.m3u` playlist generator to open MKVs with `E-AC-3` / `DTS` audio and multiple audio/subtitle tracks directly in **VLC, MPV, or PotPlayer**.
-  - Google Docs, Sheets, Slides, and Drawings export (PDF, DOCX, XLSX, PPTX, CSV, PNG, SVG).
-- **HUD Interface:**
-  - List & Grid views with lazy-loaded thumbnails (`/thumb/`).
-  - Global search, sorting, multiple root drives/folders (`DRIVE_ROOTS`), local image caching, and **ES / EN** switcher.
+- ⚡ **100% Serverless on Cloudflare Workers:** no VPS, no local server running on your PC, free up to 100,000 requests/day.
+- 🔒 **Privacy & Security:**
+  - 🔑 Optional **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protecting the index, folders, and search.
+  - 🔐 **AES-GCM Encrypted Share Links (`/s/<token>`):** anyone with a share link can preview or download **only that specific file** without logging in, while remaining blocked from the rest of your Drive.
+- 🚀 **Streaming & Downloads:**
+  - 🎬 Full `Range` header support (video seeking and multi-connection download managers like IDM/JDownloader/FDM).
+  - 🎵 On-the-fly `.m3u` playlist generator to open MKVs with `E-AC-3` / `DTS` audio and multiple audio/subtitle tracks directly in **VLC, MPV, or PotPlayer**.
+  - 📄 Google Docs, Sheets, Slides, and Drawings export (PDF, DOCX, XLSX, PPTX, CSV, PNG, SVG).
+- 🟠 **HUD Interface:**
+  - 🖼️ List & Grid views with lazy-loaded thumbnails (`/thumb/`).
+  - 🔎 Global search, sorting, multiple root drives/folders (`DRIVE_ROOTS`), local image caching, and **ES / EN** switcher.
 
 ### Prerequisites
 
@@ -103,19 +103,19 @@ It will start on `http://localhost:8787`.
 
 Índice moderno para **Google Drive** corriendo 100% serverless en **Cloudflare Workers**, con interfaz **Cyberpunk Orange HUD**, streaming con soporte de `Range`, reproductor `.m3u` para VLC/MPV/PotPlayer, miniaturas en vista grilla, soporte bilingüe (**ES / EN**) y links compartidos encriptados con **AES-GCM**.
 
-### Características
+### ✨ Características
 
-- **100% Serverless en Cloudflare Workers:** sin VPS, sin servidores corriendo en tu PC, gratis hasta 100.000 requests/día.
-- **Privacidad y Seguridad:**
-  - Login opcional con **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protegiendo el índice, carpetas y búsqueda.
-  - **Links compartidos (`/s/<token>`)** encriptados con **AES-GCM**: quien recibe el link puede previsualizar o descargar **únicamente ese archivo** sin contraseña, pero no puede acceder al resto del Drive.
-- **Streaming y Descargas:**
-  - Soporte completo de cabeceras `Range` (adelantar/retroceder videos y compatibilidad con aceleradores como IDM/JDownloader/FDM).
-  - Generador de playlist `.m3u` al vuelo para abrir MKVs con audio `E-AC-3` / `DTS` y múltiples pistas/subtítulos directo en **VLC, MPV o PotPlayer**.
-  - Exportación de Google Docs, Sheets, Slides y Drawings (PDF, DOCX, XLSX, PPTX, CSV, PNG, SVG).
-- **Interfaz HUD:**
-  - Vista Lista y Grilla con miniaturas lazy-loaded (`/thumb/`).
-  - Búsqueda global, ordenamiento, múltiples unidades/carpetas raíz (`DRIVE_ROOTS`), caché local de imágenes y selector **ES / EN**.
+- ⚡ **100% Serverless en Cloudflare Workers:** sin VPS, sin servidores corriendo en tu PC, gratis hasta 100.000 requests/día.
+- 🔒 **Privacidad y Seguridad:**
+  - 🔑 Login opcional con **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protegiendo el índice, carpetas y búsqueda.
+  - 🔐 **Links compartidos (`/s/<token>`)** encriptados con **AES-GCM**: quien recibe el link puede previsualizar o descargar **únicamente ese archivo** sin contraseña, pero no puede acceder al resto del Drive.
+- 🚀 **Streaming y Descargas:**
+  - 🎬 Soporte completo de cabeceras `Range` (adelantar/retroceder videos y compatibilidad con aceleradores como IDM/JDownloader/FDM).
+  - 🎵 Generador de playlist `.m3u` al vuelo para abrir MKVs con audio `E-AC-3` / `DTS` y múltiples pistas/subtítulos directo en **VLC, MPV o PotPlayer**.
+  - 📄 Exportación de Google Docs, Sheets, Slides y Drawings (PDF, DOCX, XLSX, PPTX, CSV, PNG, SVG).
+- 🟠 **Interfaz HUD:**
+  - 🖼️ Vista Lista y Grilla con miniaturas lazy-loaded (`/thumb/`).
+  - 🔎 Búsqueda global, ordenamiento, múltiples unidades/carpetas raíz (`DRIVE_ROOTS`), caché local de imágenes y selector **ES / EN**.
 
 ### Requisitos previos
 
