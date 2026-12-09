@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars for local testing with `pnpm dev`
+GOOGLE_CLIENT_ID="your-client-id.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET="your-client-secret"
+GOOGLE_REFRESH_TOKEN="your-refresh-token"
+ENCRYPTION_KEY="change-this-to-a-random-secret-key-32chars"
+# Optional if REQUIRE_AUTH="true":
+# AUTH_USERS="admin:1234,guest:pass"

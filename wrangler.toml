@@ -1,0 +1,30 @@
+name = "gd-index"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[vars]
+SITE_NAME = "GD-Index"
+# Comma-separated roots in format "Name:folderId" (use "root" for My Drive root, or a Shared Drive / Folder ID)
+# Example: "Mi Drive:root,Pelis:1AbCdEfGhIjKlMnOpQrStUvWxYz"
+DRIVE_ROOTS = "Mi Drive:root"
+# Set to "true" to allow downloading files flagged by Google as virus/abuse
+ALLOW_ABUSE_DOWNLOAD = "true"
+# Set to "true" to allow anyone with a valid encrypted /dl/<token> link to download without logging in
+ALLOW_PUBLIC_FILE_LINKS = "true"
+# Set to "true" to enable file ID encryption in URLs (requires ENCRYPTION_KEY secret or var)
+ENCRYPT_IDS = "true"
+# Optional: set to "true" to require login (configured via AUTH_USERS secret)
+REQUIRE_AUTH = "true"
+
+# Secrets to set via `wrangler secret put <NAME>` (or .dev.vars locally):
+# GOOGLE_CLIENT_ID
+# GOOGLE_CLIENT_SECRET
+# GOOGLE_REFRESH_TOKEN
+# ENCRYPTION_KEY (any random 32+ char string)
+# AUTH_USERS (optional, JSON array or comma-separated "user:pass,user2:pass2")

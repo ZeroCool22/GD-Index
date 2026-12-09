@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GD-Index</title>
+  <link rel="icon" type="image/png" href="/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="cyber-bg">
+  <div class="app-shell">
+    <header class="topbar glass">
+      <div class="brand" id="brandHome" title="Ir al inicio">
+        <img src="/icon.png" alt="GD-Index" class="brand-logo" />
+        <div class="brand-text">
+          <span class="hud-sys-label">SYS // DRIVE INDEXER</span>
+          <span id="siteName" class="brand-title">GD <span class="accent-word">INDEX</span></span>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input id="searchInput" type="text" placeholder="Buscar archivos o carpetas... (atajo: /)" autocomplete="off" />
+        <button id="clearSearchBtn" class="icon-btn hidden" title="Limpiar búsqueda">&times;</button>
+      </div>
+
+      <div class="toolbar-actions">
+        <select id="sortSelect" class="glass-select" title="Ordenar por">
+          <option value="name">Nombre (A-Z)</option>
+          <option value="name_desc">Nombre (Z-A)</option>
+          <option value="date">Más recientes</option>
+          <option value="size">Mayor tamaño</option>
+        </select>
+
+        <button id="langToggleBtn" class="glass-btn lang-btn" title="Cambiar idioma (ES / EN)">ES</button>
+
+        <button id="viewToggleBtn" class="icon-btn glass-btn" title="Cambiar vista (Lista / Grilla)">
+          <svg id="viewIconGrid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+          </svg>
+          <svg id="viewIconList" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="subbar">
+      <div id="rootsBar" class="roots-bar"></div>
+      <nav id="breadcrumbs" class="breadcrumbs glass"></nav>
+    </div>
+
+    <main class="content-area glass">
+      <div id="statusBar" class="status-bar">
+        <span class="hud-sys-label">SYS // FILE EXPLORER</span>
+        <span id="itemCount">Cargando...</span>
+      </div>
+
+      <div id="fileContainer" class="file-list"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-6l-2-2H5a2 2 0 0 0-2 2z"/>
+        </svg>
+        <p id="emptyText">Esta carpeta está vacía.</p>
+      </div>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="loadMoreBtn" class="primary-btn">Cargar más</button>
+      </div>
+    </main>
+
+    <button class="github-button" onclick="window.open('https://github.com/ZeroCool22','_blank','noopener')" title="github.com/ZeroCool22">
+      <img src="/github.png" alt="" /> <span>By ZeroCool22</span>
+    </button>
+  </div>
+
+  <!-- Preview Modal -->
+  <div id="previewModal" class="modal-backdrop hidden">
+    <div class="modal-card glass">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span id="modalTitle" class="modal-title">Archivo</span>
+          <span id="modalMeta" class="modal-meta"></span>
+        </div>
+        <div class="modal-actions">
+          <button id="modalM3uBtn" class="glass-btn hidden" title="Descargar playlist .m3u para abrir en VLC / MPV / PotPlayer">Abrir en VLC / MPV</button>
+          <button id="modalCopyBtn" class="glass-btn" title="Copiar enlace para compartir">Copiar link</button>
+          <a id="modalDownloadBtn" class="primary-btn" href="#" download>Descargar</a>
+          <button id="modalCloseBtn" class="icon-btn glass-btn" title="Cerrar (Esc)">&times;</button>
+        </div>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
