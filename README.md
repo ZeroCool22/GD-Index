@@ -29,7 +29,8 @@ Modern **Google Drive Index** running 100% serverless on **Cloudflare Workers**,
 - 🟠 **HUD Interface:**
   - 🖼️ List & Grid views with lazy-loaded thumbnails (`/thumb/`).
   - 🔎 Global search, sorting, multiple root drives/folders (`DRIVE_ROOTS`), local image caching, and **ES / EN** switcher.
-- 🎛️ **Playback compatibility:** in-browser preview works best with **H.264 + AAC** inside **MP4** or **WebM** — the only combo every browser decodes. MKV, HEVC, `DTS`/`E-AC-3` or multi-track releases may not play inside the browser; for those use the `.m3u` button (**VLC / MPV / PotPlayer**) or download. The worker streams them with full `Range` support either way.
+- 🎛️ **Playback compatibility:**
+  - in-browser preview works best with **H.264 + AAC** inside **MP4** or **WebM** — the only combo every browser decodes. MKV, HEVC, `DTS`/`E-AC-3` or multi-track releases may not play inside the browser; for those use the `.m3u` button (**VLC / MPV / PotPlayer**) or download. The worker streams them with full `Range` support either way.
 
 ### Prerequisites
 
@@ -121,7 +122,8 @@ It will start on `http://localhost:8787`.
 - 🟠 **Interfaz HUD:**
   - 🖼️ Vista Lista y Grilla con miniaturas lazy-loaded (`/thumb/`).
   - 🔎 Búsqueda global, ordenamiento, múltiples unidades/carpetas raíz (`DRIVE_ROOTS`), caché local de imágenes y selector **ES / EN**.
-- 🎛️ **Compatibilidad de reproducción:** la vista previa en el navegador funciona mejor con **H.264 + AAC** dentro de **MP4** o **WebM** — el único combo que decodifican todos los browsers. Los MKV, HEVC, audio `DTS`/`E-AC-3` o releases multi-pista pueden no reproducirse en el navegador; para esos usá el botón `.m3u` (**VLC / MPV / PotPlayer**) o descargá. El worker los streamea igual con soporte completo de `Range`.
+- 🎛️ **Compatibilidad de reproducción:**
+  - La vista previa en el navegador funciona mejor con **H.264 + AAC** dentro de **MP4** o **WebM** — el único combo que decodifican todos los browsers. Los MKV, HEVC, audio `DTS`/`E-AC-3` o releases multi-pista pueden no reproducirse en el navegador; para esos usá el botón `.m3u` (**VLC / MPV / PotPlayer**) o descargá. El worker los streamea igual con soporte completo de `Range`.
 
 ### Requisitos previos
 
