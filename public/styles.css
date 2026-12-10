@@ -215,6 +215,13 @@ body.cyber-bg::before {
   background: rgba(249, 115, 22, 0.1);
   border-color: rgba(249, 115, 22, 0.4);
 }
+.icon-btn.primary-btn {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  justify-content: center;
+  color: #fff;
+}
 .icon-btn svg { width: 17px; height: 17px; }
 #clearSearchBtn { position: absolute; right: 4px; }
 

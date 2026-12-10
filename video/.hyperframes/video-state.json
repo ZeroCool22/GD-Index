@@ -1,0 +1,5832 @@
+{
+  "version": 1,
+  "historyId": "dfbd80f3-a376-4336-979d-9167aad5f3ba",
+  "currentRevision": "322a8f8c-d1f5-485b-a6f8-2baf4067ed86",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "SPEC.md": {
+      "hash": "413060b2737816b0ff2915d3d2cde53a49038ba3e11bd5ee13f8e7b10c606f19",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\41\\413060b2737816b0ff2915d3d2cde53a49038ba3e11bd5ee13f8e7b10c606f19"
+    },
+    "STORYLINES.md": {
+      "hash": "082a2141beed17a7924cc82a1c56ca4f0795d183a5ac73ca5ecd13ea4a3388e0",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\08\\082a2141beed17a7924cc82a1c56ca4f0795d183a5ac73ca5ecd13ea4a3388e0"
+    },
+    "assets/01-lista.png": {
+      "hash": "8027e821a380b8ee73e2da59e1ae673ab43c4e5ea619e8a23ab79b0111af919e",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\80\\8027e821a380b8ee73e2da59e1ae673ab43c4e5ea619e8a23ab79b0111af919e"
+    },
+    "assets/02-grilla.png": {
+      "hash": "bbd54c3361060b690f6c5cd17107b35b64cb243d35a06e1870b25cf74e8ac989",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\bb\\bbd54c3361060b690f6c5cd17107b35b64cb243d35a06e1870b25cf74e8ac989"
+    },
+    "assets/03-busqueda.png": {
+      "hash": "485b5d9b07087204bc0c43c49f74c1c01fa35ea48bc948cec2e953e9645ab9c2",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\48\\485b5d9b07087204bc0c43c49f74c1c01fa35ea48bc948cec2e953e9645ab9c2"
+    },
+    "assets/04-modal-video.png": {
+      "hash": "73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\73\\73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4"
+    },
+    "assets/05-english.png": {
+      "hash": "59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\59\\59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040"
+    },
+    "assets/audio/boot-typing.mp3": {
+      "hash": "944160652faeb7b32acc9341ede4d735a5c9a4ce3fe8509ef7eab91efb430487",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\94\\944160652faeb7b32acc9341ede4d735a5c9a4ce3fe8509ef7eab91efb430487"
+    },
+    "assets/audio/click.mp3": {
+      "hash": "075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\07\\075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d"
+    },
+    "assets/audio/impact.mp3": {
+      "hash": "8cc3b0afd8813d432723883a8300f28d8b56536e783bfc805b8d72bb7e745a8f",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\8c\\8cc3b0afd8813d432723883a8300f28d8b56536e783bfc805b8d72bb7e745a8f"
+    },
+    "assets/audio/pop.mp3": {
+      "hash": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\19\\19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352"
+    },
+    "assets/audio/riser.mp3": {
+      "hash": "c0cdbf6a33495ef28184cd48f2752eb813000aeac5619c50fc28698280cd013c",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0cdbf6a33495ef28184cd48f2752eb813000aeac5619c50fc28698280cd013c"
+    },
+    "assets/audio/whoosh-a.mp3": {
+      "hash": "b3f6396bd97df7f45744b2fc19403cfff51918969bb7707d0c3e4484bade073d",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\b3\\b3f6396bd97df7f45744b2fc19403cfff51918969bb7707d0c3e4484bade073d"
+    },
+    "assets/audio/whoosh-b.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/icon.png": {
+      "hash": "13e2dd5596a0b7240cb7dd22f1b86e2dad1b72b9565d6fbeec5a639b3658b394",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\13\\13e2dd5596a0b7240cb7dd22f1b86e2dad1b72b9565d6fbeec5a639b3658b394"
+    },
+    "compositions/boot.html": {
+      "hash": "1d850aa51c557a8b683e6c07d46b7498bc230437eb88bdede6cda7b1b61fb9a9",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\1d\\1d850aa51c557a8b683e6c07d46b7498bc230437eb88bdede6cda7b1b61fb9a9"
+    },
+    "compositions/clm-claim.html": {
+      "hash": "2dcfba662d734a9935077f8a904bec88d2054f374ec7c91e93fe872f4a840ec5",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\2d\\2dcfba662d734a9935077f8a904bec88d2054f374ec7c91e93fe872f4a840ec5"
+    },
+    "compositions/end-card.html": {
+      "hash": "d44fd941348d11a6a28956e77bb6c89f3075d1ddebdb799decf53b0a7c5a5e67",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d4\\d44fd941348d11a6a28956e77bb6c89f3075d1ddebdb799decf53b0a7c5a5e67"
+    },
+    "compositions/grd-grid.html": {
+      "hash": "9fee15efc07f4669c6c9c92f3cce8a956945894afe09e7cb41c31edeaa2f671d",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\9f\\9fee15efc07f4669c6c9c92f3cce8a956945894afe09e7cb41c31edeaa2f671d"
+    },
+    "compositions/pay-english.html": {
+      "hash": "ab1204dc49f514f8a982fb7c8a5dfd3cd4820f7bbf61c4e5f3b96eb84f61cbbb",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab1204dc49f514f8a982fb7c8a5dfd3cd4820f7bbf61c4e5f3b96eb84f61cbbb"
+    },
+    "compositions/reveal.html": {
+      "hash": "2a889fe4786b7e3eb3fa641d16901cae0a31d18be27b8d2872ff7084ad23cbe6",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\2a\\2a889fe4786b7e3eb3fa641d16901cae0a31d18be27b8d2872ff7084ad23cbe6"
+    },
+    "compositions/src-search.html": {
+      "hash": "0b1c916c805c8bd73a847700a6c64b822f25578c20844ec9220fc31bda5b7881",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\0b\\0b1c916c805c8bd73a847700a6c64b822f25578c20844ec9220fc31bda5b7881"
+    },
+    "compositions/srv-serverless.html": {
+      "hash": "232d548b37aa813c0d0120df19e1ceaebddfdfb024adb01b2ac01961bcd268cc",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\23\\232d548b37aa813c0d0120df19e1ceaebddfdfb024adb01b2ac01961bcd268cc"
+    },
+    "compositions/stm-stream.html": {
+      "hash": "39ae327928c14539e7e33ed11bc3c6778a8102fccaef732574d701e315813c6a",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\39\\39ae327928c14539e7e33ed11bc3c6778a8102fccaef732574d701e315813c6a"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "aad4ce3a45e575ea261ba1e4e3f8b3a83454b342cf21a60fe921f2784ce9a884",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\aa\\aad4ce3a45e575ea261ba1e4e3f8b3a83454b342cf21a60fe921f2784ce9a884"
+    },
+    "meta.json": {
+      "hash": "143f7f7f21296673c55fd6b0362f5bbbbc7aad89f50191a36e7037eb5e277776",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\14\\143f7f7f21296673c55fd6b0362f5bbbbc7aad89f50191a36e7037eb5e277776"
+    },
+    "package.json": {
+      "hash": "8bda0a1e829d62467dda758df7e3ffd95dc7a98b9469db99c17d4ea364f7a98d",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\8b\\8bda0a1e829d62467dda758df7e3ffd95dc7a98b9469db99c17d4ea364f7a98d"
+    },
+    ".media/manifest.jsonl": {
+      "hash": "83fd48dcfb9a86bd02d238881f371e1c288da0443fd899591029a3a173a61a98",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\83\\83fd48dcfb9a86bd02d238881f371e1c288da0443fd899591029a3a173a61a98"
+    },
+    "assets/audio/bgm-bed.wav": {
+      "hash": "91c99b41e8fa636c0095f6520dc83083b71577771b0be4269934dc768759a894",
+      "content": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\91\\91c99b41e8fa636c0095f6520dc83083b71577771b0be4269934dc768759a894"
+    }
+  },
+  "revisions": {
+    "d3853c3b-a771-43e5-a4b9-451ca4391f04": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796838932371,
+      "endedAt": 1796838932381,
+      "files": {
+        "assets/audio/riser.mp3": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\1f\\1f3ae0d4c4098b7de6219ae26d090b379f63366bc01d7e1bd2b6c15ef4634cf3",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0cdbf6a33495ef28184cd48f2752eb813000aeac5619c50fc28698280cd013c"
+        },
+        "compositions/sfx-mix.html": {
+          "before": null,
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5d\\5d9caa13f2e9ce1ff2b26bf25fc312892f9aea22091bc3814437689628bcc57e"
+        },
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\2e\\2eb9f823ef9416ace5e257c755a939132b830a6c6f839a6164be43ecddf10234",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a9\\a9daf4a9608d82e242de5c4334c5bd96d56cd49aa9a217ab1732c0a9007e5501"
+        }
+      }
+    },
+    "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796838984389,
+      "endedAt": 1796838984432,
+      "files": {
+        "compositions/boot.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\56\\56925a3417094b3e3d382acf06f72f42bdd61c259011629cf1fe03fb106b3ed4",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\1d\\1d850aa51c557a8b683e6c07d46b7498bc230437eb88bdede6cda7b1b61fb9a9"
+        },
+        "compositions/sfx-mix.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5d\\5d9caa13f2e9ce1ff2b26bf25fc312892f9aea22091bc3814437689628bcc57e",
+          "after": null
+        },
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a9\\a9daf4a9608d82e242de5c4334c5bd96d56cd49aa9a217ab1732c0a9007e5501",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317"
+        }
+      }
+    },
+    "a41b173b-4cd0-4b70-9073-c7b16f8818df": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796839183488,
+      "endedAt": 1796839183493,
+      "files": {
+        "compositions/boot.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\1d\\1d850aa51c557a8b683e6c07d46b7498bc230437eb88bdede6cda7b1b61fb9a9",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\b0\\b04abefd6d6e913fb55c5028ff94d417f45d1f5c3396c7008d099b4cb357e0d5"
+        },
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a"
+        }
+      }
+    },
+    "1a987201-668a-48ac-b625-417f06a5deeb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796839217359,
+      "endedAt": 1796839217362,
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ae\\ae26d56e7de08d2e4959bc5e124e87c5e98191858e1e8b0d37078d0b985d4de2"
+        }
+      }
+    },
+    "c140169a-46a6-45a8-b4a7-4b700fdec9e6": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840005744,
+      "endedAt": 1796840006050,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5d\\5dda531bea036810df7ba8deddf750ce39e176a305a3d9a2f289cb90ed24381a"
+        }
+      }
+    },
+    "62dcf8ff-67d3-455d-9bf3-220655429483": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840009478,
+      "endedAt": 1796840009483,
+      "undoes": "c140169a-46a6-45a8-b4a7-4b700fdec9e6",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5d\\5dda531bea036810df7ba8deddf750ce39e176a305a3d9a2f289cb90ed24381a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a"
+        }
+      }
+    },
+    "5eb5c96b-f75c-4c96-b481-913ccef03efd": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840016051,
+      "endedAt": 1796840016329,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\56\\568bdaf24d75d0513ded631e3215957e3b22f332562ec2fab5f06cc5114dd117"
+        }
+      }
+    },
+    "59752c5f-c75e-4c24-81bd-93d50ccf71bd": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840035106,
+      "endedAt": 1796840035110,
+      "undoes": "5eb5c96b-f75c-4c96-b481-913ccef03efd",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\56\\568bdaf24d75d0513ded631e3215957e3b22f332562ec2fab5f06cc5114dd117",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a"
+        }
+      }
+    },
+    "8a00396a-996f-4e7c-92ac-f112c53ed32a": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Undid: Changed outside the app",
+      "startedAt": 1796840035811,
+      "endedAt": 1796840035813,
+      "undoes": "1a987201-668a-48ac-b625-417f06a5deeb",
+      "files": {
+        "REVIEW.md": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ae\\ae26d56e7de08d2e4959bc5e124e87c5e98191858e1e8b0d37078d0b985d4de2",
+          "after": null
+        }
+      }
+    },
+    "71bd1622-ac33-4ff2-8969-f770b87c9a38": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Redid: Changed outside the app",
+      "startedAt": 1796840038997,
+      "endedAt": 1796840039002,
+      "undoes": "8a00396a-996f-4e7c-92ac-f112c53ed32a",
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ae\\ae26d56e7de08d2e4959bc5e124e87c5e98191858e1e8b0d37078d0b985d4de2"
+        }
+      }
+    },
+    "46a01743-ec20-402d-8eb8-2141ac5ca8fa": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Redid: Resize timeline clips",
+      "startedAt": 1796840039708,
+      "endedAt": 1796840039713,
+      "undoes": "59752c5f-c75e-4c24-81bd-93d50ccf71bd",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\56\\568bdaf24d75d0513ded631e3215957e3b22f332562ec2fab5f06cc5114dd117"
+        }
+      }
+    },
+    "fc815014-bd1e-4f02-a290-21bd8f0a70e6": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840054446,
+      "endedAt": 1796840054450,
+      "undoes": "5eb5c96b-f75c-4c96-b481-913ccef03efd",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\56\\568bdaf24d75d0513ded631e3215957e3b22f332562ec2fab5f06cc5114dd117",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a"
+        }
+      }
+    },
+    "2aca0be2-511c-49d4-a22a-09bea7166afd": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840063417,
+      "endedAt": 1796840063906,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "ee77ebde-2ac1-4190-96d5-697dd3ac08f4": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840085893,
+      "endedAt": 1796840086132,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\7c\\7cea2cbf6e40e1af9c19d6dbad9c374310853ecaca31ca65c826293b349fc031"
+        }
+      }
+    },
+    "a632b2df-3c98-419c-aeec-8b2cb304b3d1": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840089768,
+      "endedAt": 1796840089772,
+      "undoes": "ee77ebde-2ac1-4190-96d5-697dd3ac08f4",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\7c\\7cea2cbf6e40e1af9c19d6dbad9c374310853ecaca31ca65c826293b349fc031",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "0cf6ea85-3074-4ef0-91c3-16a3629391c6": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840095233,
+      "endedAt": 1796840095482,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f3\\f34b0568ca1fb4b4cacb5d0c21953ec27505e74be9c4e1ee0e6a3e022a41a308"
+        }
+      }
+    },
+    "01dfed59-6ae5-4710-b30a-ff8358c34332": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840100646,
+      "endedAt": 1796840100650,
+      "undoes": "0cf6ea85-3074-4ef0-91c3-16a3629391c6",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f3\\f34b0568ca1fb4b4cacb5d0c21953ec27505e74be9c4e1ee0e6a3e022a41a308",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "f67287c0-bbcd-485a-80c4-d4a15ac05142": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840110580,
+      "endedAt": 1796840110765,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f3\\f34b0568ca1fb4b4cacb5d0c21953ec27505e74be9c4e1ee0e6a3e022a41a308"
+        }
+      }
+    },
+    "8598dea8-f5f5-47bc-8d4c-9824411d54c4": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840113705,
+      "endedAt": 1796840113709,
+      "undoes": "f67287c0-bbcd-485a-80c4-d4a15ac05142",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f3\\f34b0568ca1fb4b4cacb5d0c21953ec27505e74be9c4e1ee0e6a3e022a41a308",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "7684b0b5-7d8c-428f-8d53-dfeb53689895": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840846179,
+      "endedAt": 1796840846700,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\60\\6063f3a927f9f7e94913c92345d6668f28acbf1ac7277248ce3acd25c9276d7b"
+        }
+      }
+    },
+    "8195e027-47aa-4de2-aa91-698edab7a0eb": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840848778,
+      "endedAt": 1796840848792,
+      "undoes": "7684b0b5-7d8c-428f-8d53-dfeb53689895",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\60\\6063f3a927f9f7e94913c92345d6668f28acbf1ac7277248ce3acd25c9276d7b",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "076c21d1-c110-440f-86e9-52ee63164c09": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796840854989,
+      "endedAt": 1796840855454,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\2b\\2b0939c8381169cff7850c322fb0f530d03097e916c3a7ffec900432d4315ce9"
+        }
+      }
+    },
+    "b2d9fa10-c790-4c89-8a6b-fb925c05ce34": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796840856664,
+      "endedAt": 1796840856668,
+      "undoes": "076c21d1-c110-440f-86e9-52ee63164c09",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\2b\\2b0939c8381169cff7850c322fb0f530d03097e916c3a7ffec900432d4315ce9",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "862e9ef3-2405-48d3-a4a4-0e985c8d2c84": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841041028,
+      "endedAt": 1796841041627,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\33\\33fff607857d0d79afea4faaeeb1697e011ad2e7c1e4b15ab3d033d8c2160c68"
+        }
+      }
+    },
+    "afe89357-da29-4221-b4d6-39f6ad5bdf2c": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841045365,
+      "endedAt": 1796841045509,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\33\\33fff607857d0d79afea4faaeeb1697e011ad2e7c1e4b15ab3d033d8c2160c68",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fc791d3457b3b7bd65c36d59a9137b2afbae163b4a0f4ecc3c1e5dcb8b3f2c3"
+        }
+      }
+    },
+    "39110a5b-6ea7-4881-a731-b9d763e00c10": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841050166,
+      "endedAt": 1796841050171,
+      "undoes": "afe89357-da29-4221-b4d6-39f6ad5bdf2c",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fc791d3457b3b7bd65c36d59a9137b2afbae163b4a0f4ecc3c1e5dcb8b3f2c3",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\33\\33fff607857d0d79afea4faaeeb1697e011ad2e7c1e4b15ab3d033d8c2160c68"
+        }
+      }
+    },
+    "f5ffade0-3879-431b-aa14-bb7b3e754218": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841052108,
+      "endedAt": 1796841052113,
+      "undoes": "862e9ef3-2405-48d3-a4a4-0e985c8d2c84",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\33\\33fff607857d0d79afea4faaeeb1697e011ad2e7c1e4b15ab3d033d8c2160c68",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "6a584e9f-b5f6-40ae-9097-966947a4b888": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841198044,
+      "endedAt": 1796841198191,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\e3\\e30a2f91b1140040ae1802dca515f3e4e01a12cfd87fccd314c9b82a361f6f18"
+        }
+      }
+    },
+    "057baaa5-b4ba-41ec-a861-95f6853b9acb": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841203423,
+      "endedAt": 1796841203427,
+      "undoes": "6a584e9f-b5f6-40ae-9097-966947a4b888",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\e3\\e30a2f91b1140040ae1802dca515f3e4e01a12cfd87fccd314c9b82a361f6f18",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "b5b08da6-582d-4dd6-8934-313bb60972e3": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841215503,
+      "endedAt": 1796841215765,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0d36abf1edd9a7f4b66c223c568b71593fcdbf3220a331be7d9bd69c8648880"
+        }
+      }
+    },
+    "8a2912ee-1f52-450b-a89b-cbe11793f5fa": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841223417,
+      "endedAt": 1796841223673,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0d36abf1edd9a7f4b66c223c568b71593fcdbf3220a331be7d9bd69c8648880",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\08\\08f60949f7d5cb1497c566d4ea3380e3aeaee254b0d70a50a7b25946ae1092e8"
+        }
+      }
+    },
+    "7b34ea25-5b2b-474e-b355-702fbbfe852f": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        }
+      ],
+      "label": "Move timeline clips",
+      "startedAt": 1796841225842,
+      "endedAt": 1796841225842,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\08\\08f60949f7d5cb1497c566d4ea3380e3aeaee254b0d70a50a7b25946ae1092e8",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\36\\36619fa24176f83d457f951a8d407475866c52b8e4b5d47f0488fafbab8a656d"
+        }
+      }
+    },
+    "5d5d242b-b3e2-44e4-b6a6-5b89e4496305": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        }
+      ],
+      "label": "Undid: Move timeline clips",
+      "startedAt": 1796841227802,
+      "endedAt": 1796841227806,
+      "undoes": "7b34ea25-5b2b-474e-b355-702fbbfe852f",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\36\\36619fa24176f83d457f951a8d407475866c52b8e4b5d47f0488fafbab8a656d",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\08\\08f60949f7d5cb1497c566d4ea3380e3aeaee254b0d70a50a7b25946ae1092e8"
+        }
+      }
+    },
+    "85aec1f4-8a5c-4648-98a2-814ab3558db4": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841229316,
+      "endedAt": 1796841229320,
+      "undoes": "8a2912ee-1f52-450b-a89b-cbe11793f5fa",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\08\\08f60949f7d5cb1497c566d4ea3380e3aeaee254b0d70a50a7b25946ae1092e8",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0d36abf1edd9a7f4b66c223c568b71593fcdbf3220a331be7d9bd69c8648880"
+        }
+      }
+    },
+    "8a3c7497-e8f6-4497-beb1-7dd1806ac62d": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841251891,
+      "endedAt": 1796841251895,
+      "undoes": "b5b08da6-582d-4dd6-8934-313bb60972e3",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c0\\c0d36abf1edd9a7f4b66c223c568b71593fcdbf3220a331be7d9bd69c8648880",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745"
+        }
+      }
+    },
+    "488c49e0-4755-4a27-bb9c-d439115c48fb": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841252273,
+      "endedAt": 1796841252277,
+      "undoes": "2aca0be2-511c-49d4-a22a-09bea7166afd",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\a2\\a24e928bf451a25af4e5ebc1e035c65c8cce4df7ecd710e165bf08d046982745",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a"
+        }
+      }
+    },
+    "da2b69ce-38c9-463b-b075-9eb83c25182c": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Undid: Changed outside the app",
+      "startedAt": 1796841252588,
+      "endedAt": 1796841252590,
+      "undoes": "1a987201-668a-48ac-b625-417f06a5deeb",
+      "files": {
+        "REVIEW.md": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ae\\ae26d56e7de08d2e4959bc5e124e87c5e98191858e1e8b0d37078d0b985d4de2",
+          "after": null
+        }
+      }
+    },
+    "7b893d1d-afe3-44bb-a7bb-c942d8ea3a77": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Undid: Changed outside the app",
+      "startedAt": 1796841253237,
+      "endedAt": 1796841253248,
+      "undoes": "a41b173b-4cd0-4b70-9073-c7b16f8818df",
+      "files": {
+        "compositions/boot.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\b0\\b04abefd6d6e913fb55c5028ff94d417f45d1f5c3396c7008d099b4cb357e0d5",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\1d\\1d850aa51c557a8b683e6c07d46b7498bc230437eb88bdede6cda7b1b61fb9a9"
+        },
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\75\\75b6ede1063b88eb2a95e002b2868f895bf9d04c405b44222b204733fa22af7a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317"
+        }
+      }
+    },
+    "16671dd2-0a5c-4bc5-9951-5c140f1f18a3": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841279729,
+      "endedAt": 1796841279861,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\80\\80d2462977c0cb5984ddb70aa58954f0e36ac50023854109053bd282e52e7411"
+        }
+      }
+    },
+    "d18dd122-6b53-4948-8b44-d989d84508df": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841282475,
+      "endedAt": 1796841282479,
+      "undoes": "16671dd2-0a5c-4bc5-9951-5c140f1f18a3",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\80\\80d2462977c0cb5984ddb70aa58954f0e36ac50023854109053bd282e52e7411",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317"
+        }
+      }
+    },
+    "7c1f6218-de99-4c37-a1a1-607b744e48b8": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841289502,
+      "endedAt": 1796841289842,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\86\\868c48fabb21f05aecd1a28108d0c8171d3a2baf1797bd8321ad621a47b0b317",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8"
+        }
+      }
+    },
+    "d770a659-9557-4515-8664-47d768973f81": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clip",
+      "startedAt": 1796841296080,
+      "endedAt": 1796841296080,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c7\\c7a229e3db81a423ab6105e30e088a8684101d5327ac602919f692d24ff2b489"
+        }
+      }
+    },
+    "0e433e09-3278-436f-ba6c-75635ecf65ad": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clip",
+      "startedAt": 1796841299489,
+      "endedAt": 1796841299495,
+      "undoes": "d770a659-9557-4515-8664-47d768973f81",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\c7\\c7a229e3db81a423ab6105e30e088a8684101d5327ac602919f692d24ff2b489",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8"
+        }
+      }
+    },
+    "00c19650-5a06-44fc-ab30-414101ed404b": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a2",
+          "hfId": "hf-2nis",
+          "selector": "#sfx-whoosh-a2",
+          "name": "Sfx Whoosh A2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-click",
+          "hfId": "hf-ki6p",
+          "selector": "#sfx-click",
+          "name": "Sfx Click"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-b2",
+          "hfId": "hf-0zul",
+          "selector": "#sfx-whoosh-b2",
+          "name": "Sfx Whoosh B2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a3",
+          "hfId": "hf-ex2o",
+          "selector": "#sfx-whoosh-a3",
+          "name": "Sfx Whoosh A3"
+        }
+      ],
+      "label": "Move timeline clips",
+      "startedAt": 1796841317040,
+      "endedAt": 1796841317040,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "c7bd23a5-9b50-461e-b958-8392b8a19e76": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841417945,
+      "endedAt": 1796841418132,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\8a\\8a1333d359c987e41b94f6218a0dee00d43424f06e28bad72f33f18a73de2134"
+        }
+      }
+    },
+    "d3740182-0a5d-4ad2-bd79-19a8be211725": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841419870,
+      "endedAt": 1796841419874,
+      "undoes": "c7bd23a5-9b50-461e-b958-8392b8a19e76",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\8a\\8a1333d359c987e41b94f6218a0dee00d43424f06e28bad72f33f18a73de2134",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "f41d83df-6ef7-4ddd-ae98-f7b2a4ed8213": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841454870,
+      "endedAt": 1796841455174,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fbafe22d3adb403df2fc50f79ca27c5dfc3537df85d4f4759d43f6c2ab0b207"
+        }
+      }
+    },
+    "5810f03d-927d-4267-a9dc-bba03f71f3bf": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841458792,
+      "endedAt": 1796841458796,
+      "undoes": "f41d83df-6ef7-4ddd-ae98-f7b2a4ed8213",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fbafe22d3adb403df2fc50f79ca27c5dfc3537df85d4f4759d43f6c2ab0b207",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "be4625d6-f60e-40a1-9e2f-f2793e2e0678": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841488749,
+      "endedAt": 1796841488996,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fbafe22d3adb403df2fc50f79ca27c5dfc3537df85d4f4759d43f6c2ab0b207"
+        }
+      }
+    },
+    "bbcb6933-90d6-4407-ae1d-f0d600b86880": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841493938,
+      "endedAt": 1796841493944,
+      "undoes": "be4625d6-f60e-40a1-9e2f-f2793e2e0678",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\5f\\5fbafe22d3adb403df2fc50f79ca27c5dfc3537df85d4f4759d43f6c2ab0b207",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "9503ceb7-8a59-48a3-9696-d0d5032baecb": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841512697,
+      "endedAt": 1796841512963,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d6\\d65c42a30be9c85e695914780fd6984b6b4bf06679c6e1d8a63a4a006a06955a"
+        }
+      }
+    },
+    "195d3d64-2c7d-4a93-991c-76e392be629c": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841518623,
+      "endedAt": 1796841518626,
+      "undoes": "9503ceb7-8a59-48a3-9696-d0d5032baecb",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d6\\d65c42a30be9c85e695914780fd6984b6b4bf06679c6e1d8a63a4a006a06955a",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "453a6b57-5b17-4d8e-95fe-f948a3245c9d": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841525477,
+      "endedAt": 1796841525600,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d8\\d8b5d510e78a4e081fc31f69954fc5709316b06b2d50fdba4a32b6bb1f43797c"
+        }
+      }
+    },
+    "17a21973-89a0-4d4a-b0dd-51cb5c6e6d08": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841531460,
+      "endedAt": 1796841531602,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d8\\d8b5d510e78a4e081fc31f69954fc5709316b06b2d50fdba4a32b6bb1f43797c",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\eb\\eb75f77e4427e6aa350ff097e275110662ef6bc7a53677c68d48efeefd1f398e"
+        }
+      }
+    },
+    "307a63b9-dd34-4530-8971-223c7bb5fefb": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841532849,
+      "endedAt": 1796841532858,
+      "undoes": "17a21973-89a0-4d4a-b0dd-51cb5c6e6d08",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\eb\\eb75f77e4427e6aa350ff097e275110662ef6bc7a53677c68d48efeefd1f398e",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d8\\d8b5d510e78a4e081fc31f69954fc5709316b06b2d50fdba4a32b6bb1f43797c"
+        }
+      }
+    },
+    "647a10de-dca9-4ba0-b8df-3063fd60fff5": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        },
+        {
+          "file": "index.html",
+          "id": "srv",
+          "hfId": "hf-fpag",
+          "selector": "#srv",
+          "name": "Srv"
+        },
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841533493,
+      "endedAt": 1796841533498,
+      "undoes": "453a6b57-5b17-4d8e-95fe-f948a3245c9d",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\d8\\d8b5d510e78a4e081fc31f69954fc5709316b06b2d50fdba4a32b6bb1f43797c",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "2e7c679a-7b56-4577-8510-04f1024a1302": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        }
+      ],
+      "label": "Resize timeline clip",
+      "startedAt": 1796841556169,
+      "endedAt": 1796841556169,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ce\\ce4ac3c71f520efb152ac1b07892b818808b4535706b53e7cea2682b6ebd7a03"
+        }
+      }
+    },
+    "1c9aaf72-bf8c-4d3e-9637-1d82fe037475": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        }
+      ],
+      "label": "Resize timeline clip",
+      "startedAt": 1796841559165,
+      "endedAt": 1796841559165,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ce\\ce4ac3c71f520efb152ac1b07892b818808b4535706b53e7cea2682b6ebd7a03",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\80\\80f8aa08aa1becdd37683c0f4f1634e8bca41b96194f4f26a5d2ae484843e397"
+        }
+      }
+    },
+    "b9a06eb5-2a84-4f1c-b80a-95e3af24701a": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        }
+      ],
+      "label": "Undid: Resize timeline clip",
+      "startedAt": 1796841560869,
+      "endedAt": 1796841560877,
+      "undoes": "1c9aaf72-bf8c-4d3e-9637-1d82fe037475",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\80\\80f8aa08aa1becdd37683c0f4f1634e8bca41b96194f4f26a5d2ae484843e397",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ce\\ce4ac3c71f520efb152ac1b07892b818808b4535706b53e7cea2682b6ebd7a03"
+        }
+      }
+    },
+    "94b7dde6-6b70-4986-b6c0-36729fd94fac": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "reveal",
+          "hfId": "hf-zxrl",
+          "selector": "#reveal",
+          "name": "Reveal"
+        }
+      ],
+      "label": "Undid: Resize timeline clip",
+      "startedAt": 1796841623944,
+      "endedAt": 1796841623948,
+      "undoes": "2e7c679a-7b56-4577-8510-04f1024a1302",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ce\\ce4ac3c71f520efb152ac1b07892b818808b4535706b53e7cea2682b6ebd7a03",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff"
+        }
+      }
+    },
+    "4b57f355-de76-4c66-ae18-7a376d00f4bf": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a2",
+          "hfId": "hf-2nis",
+          "selector": "#sfx-whoosh-a2",
+          "name": "Sfx Whoosh A2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-click",
+          "hfId": "hf-ki6p",
+          "selector": "#sfx-click",
+          "name": "Sfx Click"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-b2",
+          "hfId": "hf-0zul",
+          "selector": "#sfx-whoosh-b2",
+          "name": "Sfx Whoosh B2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a3",
+          "hfId": "hf-ex2o",
+          "selector": "#sfx-whoosh-a3",
+          "name": "Sfx Whoosh A3"
+        }
+      ],
+      "label": "Undid: Move timeline clips",
+      "startedAt": 1796841624473,
+      "endedAt": 1796841624477,
+      "undoes": "00c19650-5a06-44fc-ab30-414101ed404b",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\ab\\ab7701b80a0044399fed1a6bbb5a776e42e8decc170452731c05e6b2872f42ff",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8"
+        }
+      }
+    },
+    "8acdefc8-261c-4869-b225-554d472887a8": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "compositions/srv-serverless.html",
+          "id": "srv-shot",
+          "hfId": "hf-2dy8",
+          "selector": "#srv-shot",
+          "name": "Srv Shot"
+        },
+        {
+          "file": "compositions/srv-serverless.html",
+          "hfId": "hf-2rex",
+          "selector": ".shot-img",
+          "name": "Shot Img",
+          "selectorIndex": 0
+        },
+        {
+          "file": "compositions/srv-serverless.html",
+          "id": "srv-label",
+          "hfId": "hf-kbre",
+          "selector": "#srv-label",
+          "name": "Srv Label"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841675254,
+      "endedAt": 1796841675361,
+      "files": {
+        "compositions/srv-serverless.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\23\\232d548b37aa813c0d0120df19e1ceaebddfdfb024adb01b2ac01961bcd268cc",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\27\\27cb4e2dd254f73bcd99da9471e55563ce1e8ea7e3df1858db88c324b04aeba9"
+        }
+      }
+    },
+    "4d70c3a5-db3c-4e91-ad57-5a9e0284358b": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "compositions/srv-serverless.html",
+          "id": "srv-shot",
+          "hfId": "hf-2dy8",
+          "selector": "#srv-shot",
+          "name": "Srv Shot"
+        },
+        {
+          "file": "compositions/srv-serverless.html",
+          "hfId": "hf-2rex",
+          "selector": ".shot-img",
+          "name": "Shot Img",
+          "selectorIndex": 0
+        },
+        {
+          "file": "compositions/srv-serverless.html",
+          "id": "srv-label",
+          "hfId": "hf-kbre",
+          "selector": "#srv-label",
+          "name": "Srv Label"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841682752,
+      "endedAt": 1796841682761,
+      "undoes": "8acdefc8-261c-4869-b225-554d472887a8",
+      "files": {
+        "compositions/srv-serverless.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\27\\27cb4e2dd254f73bcd99da9471e55563ce1e8ea7e3df1858db88c324b04aeba9",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\23\\232d548b37aa813c0d0120df19e1ceaebddfdfb024adb01b2ac01961bcd268cc"
+        }
+      }
+    },
+    "9aac9a36-6ca8-406f-a2c5-c1cedd8cca87": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a2",
+          "hfId": "hf-2nis",
+          "selector": "#sfx-whoosh-a2",
+          "name": "Sfx Whoosh A2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-click",
+          "hfId": "hf-ki6p",
+          "selector": "#sfx-click",
+          "name": "Sfx Click"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-b2",
+          "hfId": "hf-0zul",
+          "selector": "#sfx-whoosh-b2",
+          "name": "Sfx Whoosh B2"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-a3",
+          "hfId": "hf-ex2o",
+          "selector": "#sfx-whoosh-a3",
+          "name": "Sfx Whoosh A3"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-whoosh-b3",
+          "hfId": "hf-dee7",
+          "selector": "#sfx-whoosh-b3",
+          "name": "Sfx Whoosh B3"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-riser",
+          "hfId": "hf-5ll0",
+          "selector": "#sfx-riser",
+          "name": "Sfx Riser"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-impact",
+          "hfId": "hf-jmui",
+          "selector": "#sfx-impact",
+          "name": "Sfx Impact"
+        },
+        {
+          "file": "index.html",
+          "id": "sfx-pop",
+          "hfId": "hf-q6gk",
+          "selector": "#sfx-pop",
+          "name": "Sfx Pop"
+        }
+      ],
+      "label": "Move timeline clips",
+      "startedAt": 1796841736305,
+      "endedAt": 1796841736305,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\f7\\f7bf93fb02e1c4619517bad96df3ce3e07f7ece128dd2af14bb60e570bd68fa8",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\43\\43baab8d1ec65fda15523d6dcd902ed23ec691e8cb605e164b423cfff1837315"
+        }
+      }
+    },
+    "2fc09f32-4847-4bd7-824c-a4f561063b74": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Resize timeline clips",
+      "startedAt": 1796841758641,
+      "endedAt": 1796841758971,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\43\\43baab8d1ec65fda15523d6dcd902ed23ec691e8cb605e164b423cfff1837315",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\e3\\e34e60053c1696a31ce444a7c49f78ae2fa9905f33fc340cc66c1542af72d6ea"
+        }
+      }
+    },
+    "54e06b1b-05e0-4cfd-a2c0-1907443f6448": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "src",
+          "hfId": "hf-hdyl",
+          "selector": "#src",
+          "name": "Src"
+        },
+        {
+          "file": "index.html",
+          "id": "grd",
+          "hfId": "hf-p7kf",
+          "selector": "#grd",
+          "name": "Grd"
+        },
+        {
+          "file": "index.html",
+          "id": "stm",
+          "hfId": "hf-pj79",
+          "selector": "#stm",
+          "name": "Stm"
+        },
+        {
+          "file": "index.html",
+          "id": "pay",
+          "hfId": "hf-a549",
+          "selector": "#pay",
+          "name": "Pay"
+        },
+        {
+          "file": "index.html",
+          "id": "clm",
+          "hfId": "hf-waw4",
+          "selector": "#clm",
+          "name": "Clm"
+        },
+        {
+          "file": "index.html",
+          "id": "end",
+          "hfId": "hf-adyr",
+          "selector": "#end",
+          "name": "End"
+        }
+      ],
+      "label": "Undid: Resize timeline clips",
+      "startedAt": 1796841760633,
+      "endedAt": 1796841760637,
+      "undoes": "2fc09f32-4847-4bd7-824c-a4f561063b74",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\e3\\e34e60053c1696a31ce444a7c49f78ae2fa9905f33fc340cc66c1542af72d6ea",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\43\\43baab8d1ec65fda15523d6dcd902ed23ec691e8cb605e164b423cfff1837315"
+        }
+      }
+    },
+    "172ca465-5f30-497a-871f-d0bbc4418279": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796844531978,
+      "endedAt": 1796844533981,
+      "files": {
+        ".media/manifest.jsonl": {
+          "before": null,
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\83\\83fd48dcfb9a86bd02d238881f371e1c288da0443fd899591029a3a173a61a98"
+        }
+      }
+    },
+    "98217815-2224-438f-806e-f939d2a24bdd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796844573888,
+      "endedAt": 1796844575898,
+      "files": {
+        "assets/audio/bgm-bed.wav": {
+          "before": null,
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\91\\91c99b41e8fa636c0095f6520dc83083b71577771b0be4269934dc768759a894"
+        }
+      }
+    },
+    "322a8f8c-d1f5-485b-a6f8-2baf4067ed86": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796844587830,
+      "endedAt": 1796844589833,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\43\\43baab8d1ec65fda15523d6dcd902ed23ec691e8cb605e164b423cfff1837315",
+          "after": "C:\\Users\\ZeroCool22\\.cache\\hyperframes\\history\\dfbd80f3-a376-4336-979d-9167aad5f3ba\\blobs\\aa\\aad4ce3a45e575ea261ba1e4e3f8b3a83454b342cf21a60fe921f2784ce9a884"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "322a8f8c-d1f5-485b-a6f8-2baf4067ed86",
+      "id": "0cf5ff21-f17b-4a8d-b112-0a987886ceb4"
+    },
+    "revisions": {
+      "d3853c3b-a771-43e5-a4b9-451ca4391f04": [
+        {
+          "id": "cb803eb4-16f7-4a13-b2a7-9273f3c4de05",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796838938048,
+          "contentHash": "9e77c6ecc0034adbf1ca182be68d237e3cd518f6d53e6c274c9694e051a6d0fe",
+          "revision": "d3853c3b-a771-43e5-a4b9-451ca4391f04",
+          "inputFingerprint": "55c301c359bd31baf239bf589659ac51a775baf16d2ac6a7c14a073ebd8e5973",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        }
+      ],
+      "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2": [
+        {
+          "id": "8167b160-d003-4345-afc6-bf11b3dc6cce",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796838990317,
+          "contentHash": "e00c7e4d90b13a779127220234c43c65c3337f06d4d9d312de1cd9e7fab2afd3",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        }
+      ],
+      "1a987201-668a-48ac-b625-417f06a5deeb": [
+        {
+          "id": "4dc01c7d-8f90-4b72-934c-5eca416fe18b",
+          "scope": "project",
+          "report": "D:\\Portables\\GD-Index\\video\\.hyperframes\\artifacts\\checks\\4dc01c7d-8f90-4b72-934c-5eca416fe18b.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796839223392,
+          "contentHash": "e00c7e4d90b13a779127220234c43c65c3337f06d4d9d312de1cd9e7fab2afd3",
+          "revision": "1a987201-668a-48ac-b625-417f06a5deeb",
+          "inputFingerprint": "ce1ce781ac98dc8ef238ecd69bce1b97013c3ca8e39fbbedf9e62edd1e9ec2b9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "322a8f8c-d1f5-485b-a6f8-2baf4067ed86": [
+        {
+          "id": "0cf5ff21-f17b-4a8d-b112-0a987886ceb4",
+          "scope": "project",
+          "report": "D:\\Portables\\GD-Index\\video\\.hyperframes\\artifacts\\checks\\0cf5ff21-f17b-4a8d-b112-0a987886ceb4.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796844605170,
+          "contentHash": "777cc7fae96c3652d4e9cc38da220af93028efdcfc74ddfbb4bda9a345fcce20",
+          "revision": "322a8f8c-d1f5-485b-a6f8-2baf4067ed86",
+          "inputFingerprint": "d8f26626c1966504e5837ff23f9956803077aa7d53c7cc5d9338e6e6c96894da",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "ea93506b-a13a-4e2c-a9aa-5b962d8758fb",
+        "scope": "project",
+        "report": "D:\\Portables\\GD-Index\\video\\.hyperframes\\artifacts\\checks\\ea93506b-a13a-4e2c-a9aa-5b962d8758fb.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796838885893,
+        "contentHash": "c313d80486d0c251e51c4aac608a8c7ab136b07b71fe266213d58c223d37cc2d",
+        "revision": null,
+        "inputFingerprint": "b87972859099330c8cf99db55579e50a757430d4561a212f18432b4706c0c064",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {
+      "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2": [
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-0",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003174,
+          "contentHash": "5392679efe134dd31b5af4d702bee5edf3dc51af419a5ef22dae49c3dd1c2c59",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-1",
+          "time": 2.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003174,
+          "contentHash": "016e2c3885bcc9b0b392f7dcce2ee18543cefa3c18681a322cbf1dda40ca4888",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-2",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "c17f3b2fda172810672a5b43c842acde471d36a9394447d6af92e4c177b3eb53",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-3",
+          "time": 8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "775c6e3f39169fb339d45bf5572f650a3d5837fab80bee2055288b9588f3a259",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-4",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "0ca1d6525a932a492f9a0df989c97139a75042689f444d8a831070720ac9791b",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-5",
+          "time": 18.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "5ede6ae368f336a534b95f32e9b4cedd68272e134ad6ccafa968863f24d63096",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-6",
+          "time": 23.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "d03baa35ce3fca2be9ea0e560fdeac46e9ba6eff65e5137e0fb520d5bc720282",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-7",
+          "time": 28.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003175,
+          "contentHash": "b0021064d24aa43e626cfb9dc3df1f9467e9fe69e8b77c6b0a39193df14c6eb1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-8",
+          "time": 31.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003176,
+          "contentHash": "b82a42759c487c114a44917bb64a776a4c2cd40e0db8507ca1c29b1134ae63d1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-9",
+          "time": 33.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003176,
+          "contentHash": "2d7f2e5813090ef4bd6a5d62ea8f1dc93c290bc0a13de546f90c58f07b8dbf65",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "2e726ca9-21ce-40db-9159-0b147af355cb-10",
+          "time": 34.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839003176,
+          "contentHash": "2d7f2e5813090ef4bd6a5d62ea8f1dc93c290bc0a13de546f90c58f07b8dbf65",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-0",
+          "time": 0.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "boot"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132193,
+          "contentHash": "8ad5c2320ed36157948e7ba15b46f1c56b88d9f8eb873ab9362e6c95ce33ff5e",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-1",
+          "time": 1.25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "boot mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132194,
+          "contentHash": "e2dbca496338fd751640f1614cf4ddceee3dee12038d5ad630d51376ffaf1b5c",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-2",
+          "time": 2.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "reveal"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132194,
+          "contentHash": "af3cfbf5ffd9f3669d3728c822ac986794a9a142bd14c8ae87dcaffc9e3cfd96",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-3",
+          "time": 4.25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "reveal mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132195,
+          "contentHash": "c17f3b2fda172810672a5b43c842acde471d36a9394447d6af92e4c177b3eb53",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-4",
+          "time": 6.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "srv"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132195,
+          "contentHash": "6396ec33c7e7b69f5e26bc8f87b3bdc43f067419e57f705e07297b89cca3df06",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-5",
+          "time": 8.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "srv mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132196,
+          "contentHash": "775c6e3f39169fb339d45bf5572f650a3d5837fab80bee2055288b9588f3a259",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-6",
+          "time": 11.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "src"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132196,
+          "contentHash": "5c8261ee27efbccf9e17ab88fba81e8de9da6b45ecaddcc7d168c164bbd8c4f8",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-7",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "src mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132197,
+          "contentHash": "0ca1d6525a932a492f9a0df989c97139a75042689f444d8a831070720ac9791b",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-8",
+          "time": 16.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "grd"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132198,
+          "contentHash": "27afb84a035fd6d6fa8c5063c5fa758ad301c28a37dfe5630a66d62d67131177",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-9",
+          "time": 18.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "grd mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132198,
+          "contentHash": "5ede6ae368f336a534b95f32e9b4cedd68272e134ad6ccafa968863f24d63096",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-10",
+          "time": 21.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "stm"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132199,
+          "contentHash": "73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-11",
+          "time": 23.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "stm mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132200,
+          "contentHash": "1a80d1d664fda865dc6752c52afbedb669349454c5cfb6a1a94835314a271a34",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-12",
+          "time": 26.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "pay"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132200,
+          "contentHash": "59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-13",
+          "time": 28.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "pay mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132201,
+          "contentHash": "b0021064d24aa43e626cfb9dc3df1f9467e9fe69e8b77c6b0a39193df14c6eb1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-14",
+          "time": 30.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "clm"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132202,
+          "contentHash": "d3ff6cc6df730437860b2ab21dd9f6b1d92de0cfda035e8a299a0fd37e141dc8",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-15",
+          "time": 32.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "end"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132203,
+          "contentHash": "627247c952fee746e240d7f0e02308c22c87e5f209046b5aada878e34b66b615",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-16",
+          "time": 33.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "end mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132204,
+          "contentHash": "2d7f2e5813090ef4bd6a5d62ea8f1dc93c290bc0a13de546f90c58f07b8dbf65",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-17",
+          "time": 2.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132205,
+          "contentHash": "016e2c3885bcc9b0b392f7dcce2ee18543cefa3c18681a322cbf1dda40ca4888",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-18",
+          "time": 2.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132205,
+          "contentHash": "f62f62157e9dbc3dc33aa7faaeeebbc1b8935a68b15b6912bcb5fecf048e0480",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-19",
+          "time": 2.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut boot -> reveal"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132206,
+          "contentHash": "f62f62157e9dbc3dc33aa7faaeeebbc1b8935a68b15b6912bcb5fecf048e0480",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-20",
+          "time": 2.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132207,
+          "contentHash": "f62f62157e9dbc3dc33aa7faaeeebbc1b8935a68b15b6912bcb5fecf048e0480",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-21",
+          "time": 2.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132208,
+          "contentHash": "8000e1ea18de6691a859e2ccc30fdb843171a45519d8938dd97b13ab50796a32",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-22",
+          "time": 5.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132209,
+          "contentHash": "1265ec88e0ea17498de337b0e2e105d444db2949d4868ac335f6dabf1b5d1305",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-23",
+          "time": 5.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132210,
+          "contentHash": "42f672503555743220deced037f8f80ff270195448b1e7cb7e5197b485edc0cf",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-24",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut reveal -> srv"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132212,
+          "contentHash": "8027e821a380b8ee73e2da59e1ae673ab43c4e5ea619e8a23ab79b0111af919e",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-25",
+          "time": 6.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132213,
+          "contentHash": "8027e821a380b8ee73e2da59e1ae673ab43c4e5ea619e8a23ab79b0111af919e",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-26",
+          "time": 6.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132214,
+          "contentHash": "8027e821a380b8ee73e2da59e1ae673ab43c4e5ea619e8a23ab79b0111af919e",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-27",
+          "time": 10.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132215,
+          "contentHash": "775c6e3f39169fb339d45bf5572f650a3d5837fab80bee2055288b9588f3a259",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-28",
+          "time": 10.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132216,
+          "contentHash": "775c6e3f39169fb339d45bf5572f650a3d5837fab80bee2055288b9588f3a259",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-29",
+          "time": 11,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut srv -> src"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132217,
+          "contentHash": "5c8261ee27efbccf9e17ab88fba81e8de9da6b45ecaddcc7d168c164bbd8c4f8",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-30",
+          "time": 11.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132219,
+          "contentHash": "5c8261ee27efbccf9e17ab88fba81e8de9da6b45ecaddcc7d168c164bbd8c4f8",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-31",
+          "time": 11.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132220,
+          "contentHash": "5c8261ee27efbccf9e17ab88fba81e8de9da6b45ecaddcc7d168c164bbd8c4f8",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-32",
+          "time": 15.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132221,
+          "contentHash": "fd4abb2bf35bd47d6f89a2465678353562070fc937c343ad7e598cd42c509e8f",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-33",
+          "time": 15.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132223,
+          "contentHash": "fd4abb2bf35bd47d6f89a2465678353562070fc937c343ad7e598cd42c509e8f",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-34",
+          "time": 16,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut src -> grd"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132224,
+          "contentHash": "27afb84a035fd6d6fa8c5063c5fa758ad301c28a37dfe5630a66d62d67131177",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-35",
+          "time": 16.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132225,
+          "contentHash": "27afb84a035fd6d6fa8c5063c5fa758ad301c28a37dfe5630a66d62d67131177",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-36",
+          "time": 16.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132227,
+          "contentHash": "27afb84a035fd6d6fa8c5063c5fa758ad301c28a37dfe5630a66d62d67131177",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-37",
+          "time": 20.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132228,
+          "contentHash": "16d46b43269410a7e73fe3c1b498227e3a2235f021848d446913af1a53d64f50",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-38",
+          "time": 20.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132230,
+          "contentHash": "16d46b43269410a7e73fe3c1b498227e3a2235f021848d446913af1a53d64f50",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-39",
+          "time": 21,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut grd -> stm"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132231,
+          "contentHash": "73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-40",
+          "time": 21.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132233,
+          "contentHash": "73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-41",
+          "time": 21.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132235,
+          "contentHash": "73d4de69b1d43c85b5d333556acc888380eed53aae8d2a2c3c7b9d0688befce4",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-42",
+          "time": 26.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132236,
+          "contentHash": "b2e2a62247f0b83e04ea447d02f8ebd44afecf774389b2a9c7d13baff273ed37",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-43",
+          "time": 26.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132238,
+          "contentHash": "b2e2a62247f0b83e04ea447d02f8ebd44afecf774389b2a9c7d13baff273ed37",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-44",
+          "time": 26.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut stm -> pay"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132239,
+          "contentHash": "59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-45",
+          "time": 26.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132241,
+          "contentHash": "59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-46",
+          "time": 26.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132243,
+          "contentHash": "59b4a7b7705e6457b4487e3590dd4b5c69d34f1142dfa7ff5494bd8653b37040",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-47",
+          "time": 30.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132245,
+          "contentHash": "b0021064d24aa43e626cfb9dc3df1f9467e9fe69e8b77c6b0a39193df14c6eb1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-48",
+          "time": 30.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132247,
+          "contentHash": "b0021064d24aa43e626cfb9dc3df1f9467e9fe69e8b77c6b0a39193df14c6eb1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-49",
+          "time": 30.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut pay -> clm"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132248,
+          "contentHash": "34e2c25102cd1100ba15edb271a0e442b41d0ffac26f102fa3f97c438f9a5d99",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-50",
+          "time": 30.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132250,
+          "contentHash": "1d2497b564081f6fcba7d0590e3500c598cfb54d0483e880302aaab9a8a876c2",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-51",
+          "time": 30.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132252,
+          "contentHash": "9a9cb0c2792c49fc0abc514acbacf1d3e140818d8ab91e66b4194c12e074386f",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-52",
+          "time": 31.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132254,
+          "contentHash": "b82a42759c487c114a44917bb64a776a4c2cd40e0db8507ca1c29b1134ae63d1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-53",
+          "time": 31.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132256,
+          "contentHash": "b82a42759c487c114a44917bb64a776a4c2cd40e0db8507ca1c29b1134ae63d1",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-54",
+          "time": 32,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut clm -> end"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132258,
+          "contentHash": "f62f62157e9dbc3dc33aa7faaeeebbc1b8935a68b15b6912bcb5fecf048e0480",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-55",
+          "time": 32.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132260,
+          "contentHash": "f62f62157e9dbc3dc33aa7faaeeebbc1b8935a68b15b6912bcb5fecf048e0480",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "e869c2f9-fa0f-4432-83e8-d1d77d7ccc51-56",
+          "time": 32.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839132262,
+          "contentHash": "2ae84ff80c3812465f974d48532ed4fa085f9b931e962fbf3e565f6ac58d3efe",
+          "revision": "9b1e5dff-f5f6-4d11-b0f9-a1c874136eb2",
+          "inputFingerprint": "cefd54fb53e383f8c36a7ae1de0b4ff3e20f4bfdfa89cd3f5c7bb503bfae9fc6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        }
+      ],
+      "a41b173b-4cd0-4b70-9073-c7b16f8818df": [
+        {
+          "scope": "full",
+          "id": "cfb570d2-b505-4201-a916-39a5d85ff817-0",
+          "time": 0.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839186791,
+          "contentHash": "18e6471c5fd1e812408cc9bf49b00db8021d3f37c2908394659e9a92dd9a1167",
+          "revision": "a41b173b-4cd0-4b70-9073-c7b16f8818df",
+          "inputFingerprint": "c18ada91e900878e2d7acc1fc6acb3e49a190e22bd4aeed80fd5163829bce3af",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "cfb570d2-b505-4201-a916-39a5d85ff817-1",
+          "time": 0.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839186793,
+          "contentHash": "5b8ac4adffbee33e32f8a315f4065aeb3c42fa0d6d3908ab660f9b8234716c4b",
+          "revision": "a41b173b-4cd0-4b70-9073-c7b16f8818df",
+          "inputFingerprint": "c18ada91e900878e2d7acc1fc6acb3e49a190e22bd4aeed80fd5163829bce3af",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "cfb570d2-b505-4201-a916-39a5d85ff817-2",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839186796,
+          "contentHash": "e2dbca496338fd751640f1614cf4ddceee3dee12038d5ad630d51376ffaf1b5c",
+          "revision": "a41b173b-4cd0-4b70-9073-c7b16f8818df",
+          "inputFingerprint": "c18ada91e900878e2d7acc1fc6acb3e49a190e22bd4aeed80fd5163829bce3af",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        },
+        {
+          "scope": "full",
+          "id": "cfb570d2-b505-4201-a916-39a5d85ff817-3",
+          "time": 34.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796839186799,
+          "contentHash": "2d7f2e5813090ef4bd6a5d62ea8f1dc93c290bc0a13de546f90c58f07b8dbf65",
+          "revision": "a41b173b-4cd0-4b70-9073-c7b16f8818df",
+          "inputFingerprint": "c18ada91e900878e2d7acc1fc6acb3e49a190e22bd4aeed80fd5163829bce3af",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e4c2699b-0d76-4469-9f26-45810232f075"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2f85fb8f-41e0-46a8-9020-45fbbc66a743",
+      "completedAt": 1796844645399,
+      "output": "D:\\Portables\\GD-Index\\video\\renders\\video_2026-12-09_16-30-07.mp4",
+      "status": "completed",
+      "revision": "322a8f8c-d1f5-485b-a6f8-2baf4067ed86"
+    },
+    "retainedRevisions": [
+      "322a8f8c-d1f5-485b-a6f8-2baf4067ed86",
+      "1a987201-668a-48ac-b625-417f06a5deeb"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

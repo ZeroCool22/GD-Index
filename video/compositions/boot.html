@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #050508;
+      background-image:
+        linear-gradient(rgba(249, 115, 22, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(249, 115, 22, 0.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+      overflow: hidden;
+      font-family: "JetBrains Mono", monospace;
+    }
+    #boot-label {
+      position: absolute;
+      left: 96px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    #boot-typebox {
+      position: relative;
+      display: inline-block;
+      overflow: hidden;
+      clip-path: inset(0 100% 0 0);
+    }
+    #boot-text {
+      color: #fb923c;
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    #boot-caret {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 4px;
+      height: 40px;
+      background: #f97316;
+      margin-top: -4px;
+    }
+    #boot-scan {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #f97316 20%, #fcd34d 50%, #f97316 80%, transparent);
+      opacity: 0.55;
+    }
+    #boot-flash {
+      position: absolute;
+      inset: 0;
+      background: #ffb267;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="boot" data-width="1920" data-height="1080">
+    <div id="boot-label" class="clip" data-start="0" data-duration="2.2" data-track-index="1">
+      <span id="boot-typebox"><span id="boot-text">SYS // DRIVE INDEXER</span></span>
+      <span id="boot-caret"></span>
+    </div>
+    <div id="boot-scan" class="clip" data-start="1.4" data-duration="1.1" data-track-index="1" data-layout-allow-overflow></div>
+    <div id="boot-flash" class="clip" data-start="2.1" data-duration="0.4" data-track-index="1"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#boot-typebox", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.0, ease: "steps(20)" }, 0.3);
+    tl.fromTo("#boot-caret", { x: 0 }, { x: 428, duration: 1.0, ease: "steps(20)" }, 0.3);
+    tl.set("#boot-caret", { opacity: 0 }, 1.5);
+    tl.set("#boot-caret", { opacity: 1 }, 1.72);
+    tl.set("#boot-caret", { opacity: 0 }, 1.94);
+    tl.set("#boot-caret", { opacity: 1 }, 2.1);
+    tl.fromTo("#boot-scan", { y: -10 }, { y: 1090, duration: 0.7, ease: "power1.in" }, 1.4);
+    tl.fromTo("#boot-flash", { opacity: 0 }, { opacity: 0.85, duration: 0.06, ease: "none" }, 2.1);
+    tl.to("#boot-flash", { opacity: 0, duration: 0.22, ease: "power2.out" }, 2.16);
+    window.__timelines["boot"] = tl;
+  </script>
+</template>

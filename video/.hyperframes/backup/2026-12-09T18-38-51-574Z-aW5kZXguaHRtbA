@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #050508;
+        --ink: #f4f4f5;
+        --accent: #f97316;
+        --font-display: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        position: relative;
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-d8fi"
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="33.95"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div data-hf-id="hf-rsig" id="boot" data-composition-id="boot" data-composition-src="compositions/boot.html" data-start="0" data-duration="2.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-zxrl" id="reveal" data-composition-id="reveal" data-composition-src="compositions/reveal.html" data-start="2.5" data-duration="2.49" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" data-playback-start="0"></div>
+      <div data-hf-id="hf-fpag" id="srv" data-composition-id="srv" data-composition-src="compositions/srv-serverless.html" data-start="5" data-duration="3.37" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" data-playback-start="0"></div>
+      <div data-hf-id="hf-hdyl" id="src" data-composition-id="src" data-composition-src="compositions/src-search.html" data-start="8.37" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-p7kf" id="grd" data-composition-id="grd" data-composition-src="compositions/grd-grid.html" data-start="13.37" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-pj79" id="stm" data-composition-id="stm" data-composition-src="compositions/stm-stream.html" data-start="18.37" data-duration="5.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-a549" id="pay" data-composition-id="pay" data-composition-src="compositions/pay-english.html" data-start="23.87" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-waw4" id="clm" data-composition-id="clm" data-composition-src="compositions/clm-claim.html" data-start="27.87" data-duration="1.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div data-hf-id="hf-adyr" id="end" data-composition-id="end" data-composition-src="compositions/end-card.html" data-start="29.37" data-duration="3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <audio data-hf-id="hf-pxop" id="sfx-typing" class="clip" src="assets/audio/boot-typing.mp3" data-start="0.35" data-duration="1.5" data-track-index="2" data-volume="0.5"></audio>
+      <audio data-hf-id="hf-52ms" id="sfx-whoosh-a1" class="clip" src="assets/audio/whoosh-a.mp3" data-start="2.4" data-duration="1.1" data-track-index="2" data-volume="0.8"></audio>
+      <audio data-hf-id="hf-vvcf" id="sfx-whoosh-b1" class="clip" src="assets/audio/whoosh-b.mp3" data-start="5.9" data-duration="0.57" data-track-index="2" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-2nis" id="sfx-whoosh-a2" class="clip" src="assets/audio/whoosh-a.mp3" data-start="9.37" data-duration="1.1" data-track-index="2" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-ki6p" id="sfx-click" class="clip" src="assets/audio/click.mp3" data-start="11.37" data-duration="0.36" data-track-index="2" data-volume="0.9"></audio>
+      <audio data-hf-id="hf-0zul" id="sfx-whoosh-b2" class="clip" src="assets/audio/whoosh-b.mp3" data-start="14.37" data-duration="0.57" data-track-index="2" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-ex2o" id="sfx-whoosh-a3" class="clip" src="assets/audio/whoosh-a.mp3" data-start="19.37" data-duration="1.1" data-track-index="2" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-dee7" id="sfx-whoosh-b3" class="clip" src="assets/audio/whoosh-b.mp3" data-start="26.4" data-duration="0.57" data-track-index="2" data-volume="0.7"></audio>
+      <audio data-hf-id="hf-5ll0" id="sfx-riser" class="clip" src="assets/audio/riser.mp3" data-start="30.15" data-duration="2" data-track-index="2" data-volume="0.8"></audio>
+      <audio data-hf-id="hf-jmui" id="sfx-impact" class="clip" src="assets/audio/impact.mp3" data-start="32.15" data-duration="1.8" data-track-index="2" data-volume="1"></audio>
+      <audio data-hf-id="hf-q6gk" id="sfx-pop" class="clip" src="assets/audio/pop.mp3" data-start="33" data-duration="0.7" data-track-index="3" data-volume="0.5"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+      window.__timelines["main"].seek(0);
+    </script>
+  </body>
+</html>

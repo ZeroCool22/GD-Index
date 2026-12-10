@@ -178,8 +178,8 @@ function applyLang() {
   els.loadMoreBtn.textContent = t("loadMore");
   els.modalM3uBtn.textContent = t("m3uBtn");
   els.modalM3uBtn.title = t("m3uTitle");
-  els.modalCopyBtn.textContent = t("copyLinkBtn");
-  els.modalDownloadBtn.textContent = t("downloadBtn");
+  els.modalCopyBtn.title = t("copyShareTitle");
+  els.modalDownloadBtn.title = t("downloadTitle");
   els.modalCloseBtn.title = t("closeTitle");
 }
 
