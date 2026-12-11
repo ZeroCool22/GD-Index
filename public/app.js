@@ -34,6 +34,18 @@ const I18N = {
     previewTextError: "No se pudo previsualizar este archivo.",
     noPreview: "Sin vista previa disponible. Usá el botón Descargar o Copiar link.",
     toastCopied: "Enlace para compartir copiado",
+    toastCopiedTtl: "Enlace copiado",
+    sharePrompt: "Elegí el vencimiento del enlace:",
+    ttl1h: "1 hora",
+    ttl2h: "2 horas",
+    ttl24h: "24 horas",
+    ttl7d: "7 días",
+    ttl0: "Sin vencimiento",
+    unitMin: "Minutos",
+    unitHour: "Horas",
+    unitDay: "Días",
+    customCopy: "Copiar",
+    invalidTime: "Ingresá un tiempo válido",
     dateLocale: "es-ES",
   },
   en: {
@@ -71,6 +83,18 @@ const I18N = {
     previewTextError: "Could not preview this file.",
     noPreview: "No preview available. Use Download or Copy link.",
     toastCopied: "Share link copied",
+    toastCopiedTtl: "Link copied",
+    sharePrompt: "Choose link expiration:",
+    ttl1h: "1 hour",
+    ttl2h: "2 hours",
+    ttl24h: "24 hours",
+    ttl7d: "7 days",
+    ttl0: "No expiry",
+    unitMin: "Minutes",
+    unitHour: "Hours",
+    unitDay: "Days",
+    customCopy: "Copy",
+    invalidTime: "Enter a valid duration",
     dateLocale: "en-US",
   },
 };
@@ -119,6 +143,14 @@ const els = {
   modalCopyBtn: document.getElementById("modalCopyBtn"),
   modalDownloadBtn: document.getElementById("modalDownloadBtn"),
   modalCloseBtn: document.getElementById("modalCloseBtn"),
+  shareModal: document.getElementById("shareModal"),
+  shareFileName: document.getElementById("shareFileName"),
+  sharePrompt: document.getElementById("sharePrompt"),
+  shareOptions: document.getElementById("shareOptions"),
+  shareCustomVal: document.getElementById("shareCustomVal"),
+  shareCustomUnit: document.getElementById("shareCustomUnit"),
+  shareCustomBtn: document.getElementById("shareCustomBtn"),
+  shareCloseBtn: document.getElementById("shareCloseBtn"),
   toast: document.getElementById("toast"),
 };
 
@@ -181,6 +213,18 @@ function applyLang() {
   els.modalCopyBtn.title = t("copyShareTitle");
   els.modalDownloadBtn.title = t("downloadTitle");
   els.modalCloseBtn.title = t("closeTitle");
+  els.sharePrompt.textContent = t("sharePrompt");
+  els.shareCloseBtn.title = t("closeTitle");
+  const ttlLabels = { "3600": t("ttl1h"), "7200": t("ttl2h"), "86400": t("ttl24h"), "604800": t("ttl7d"), "0": t("ttl0") };
+  els.shareOptions.querySelectorAll(".share-opt").forEach((btn) => {
+    const key = btn.getAttribute("data-ttl");
+    if (key && ttlLabels[key]) btn.textContent = ttlLabels[key];
+  });
+  const uOpts = els.shareCustomUnit.options;
+  if (uOpts[0]) uOpts[0].textContent = t("unitMin");
+  if (uOpts[1]) uOpts[1].textContent = t("unitHour");
+  if (uOpts[2]) uOpts[2].textContent = t("unitDay");
+  els.shareCustomBtn.textContent = t("customCopy");
 }
 
 function showToast(msg) {
@@ -334,11 +378,11 @@ function renderFiles(append = false) {
       <div class="file-meta size-col">${file.isFolder ? folderMetaIcon : sizeIcon}<span>${file.isFolder ? t("folder") : formatBytes(file.size)}</span></div>
       <div class="file-meta date-col">${dateIcon}<span>${formatDate(file.modifiedTime)}</span></div>
       <div class="row-actions">
+        <button class="action-chip icon-only copy-btn" title="${t("copyShareTitle")}">${linkIcon}</button>
         ${
           file.isFolder
             ? ""
-            : `<button class="action-chip icon-only copy-btn" title="${t("copyShareTitle")}">${linkIcon}</button>
-               <a class="action-chip icon-only dl-btn" href="${dlUrl}" download title="${t("downloadTitle")}">${dlIcon}</a>`
+            : `<a class="action-chip icon-only dl-btn" href="${dlUrl}" download title="${t("downloadTitle")}">${dlIcon}</a>`
         }
       </div>
     `;
@@ -358,10 +402,9 @@ function renderFiles(append = false) {
 
     const copyBtn = row.querySelector(".copy-btn");
     if (copyBtn) {
-      copyBtn.onclick = async (e) => {
+      copyBtn.onclick = (e) => {
         e.stopPropagation();
-        await navigator.clipboard.writeText(shareUrl);
-        showToast(t("toastCopied"));
+        openShareModal(file);
       };
     }
 
@@ -371,6 +414,7 @@ function renderFiles(append = false) {
 
 async function openPreview(file, rawUrl, dlUrl, shareUrl) {
   const cat = getFileCategory(file);
+  state.activePreviewFile = file;
   state.activePreviewUrl = shareUrl || rawUrl;
   state.activeRawUrl = rawUrl;
   state.activeFileName = file.name;
@@ -589,10 +633,67 @@ els.modalCloseBtn.onclick = closePreview;
 els.previewModal.onclick = (e) => {
   if (e.target === els.previewModal) closePreview();
 };
-els.modalCopyBtn.onclick = async () => {
-  if (!state.activePreviewUrl) return;
-  await navigator.clipboard.writeText(state.activePreviewUrl);
-  showToast(t("toastCopied"));
+function openShareModal(file) {
+  state.shareTarget = file;
+  els.shareFileName.textContent = file.name;
+  els.shareModal.classList.remove("hidden");
+}
+
+function closeShareModal() {
+  els.shareModal.classList.add("hidden");
+  state.shareTarget = null;
+}
+
+els.shareCloseBtn.onclick = closeShareModal;
+els.shareModal.onclick = (e) => {
+  if (e.target === els.shareModal) closeShareModal();
+};
+
+async function generateAndCopyShare(file, ttl, label) {
+  closeShareModal();
+  try {
+    const res = await fetch(`/api/share?id=${encodeURIComponent(file.id)}&ttl=${ttl}`);
+    const data = await res.json();
+    if (data.error || !data.token) {
+      showToast(`Error: ${data.error || "share failed"}`);
+      return;
+    }
+    const url = `${location.origin}/s/${encodeURIComponent(data.token)}/${encodeURIComponent(file.name)}?lang=${state.lang}`;
+    await navigator.clipboard.writeText(url);
+    showToast(`${t("toastCopiedTtl")} (${label})`);
+  } catch {
+    showToast("Error al generar enlace");
+  }
+}
+
+els.shareOptions.querySelectorAll(".share-opt").forEach((btn) => {
+  btn.onclick = () => {
+    const file = state.shareTarget;
+    if (!file) return;
+    const ttl = Number(btn.getAttribute("data-ttl") || "0");
+    generateAndCopyShare(file, ttl, btn.textContent);
+  };
+});
+
+els.shareCustomBtn.onclick = () => {
+  const file = state.shareTarget;
+  if (!file) return;
+  const val = Number(els.shareCustomVal.value);
+  const unit = Number(els.shareCustomUnit.value);
+  if (!Number.isFinite(val) || val <= 0) {
+    showToast(t("invalidTime"));
+    return;
+  }
+  const unitLabel = els.shareCustomUnit.options[els.shareCustomUnit.selectedIndex]?.textContent || "";
+  generateAndCopyShare(file, Math.floor(val * unit), `${val} ${unitLabel.toLowerCase()}`);
+};
+
+els.shareCustomVal.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") els.shareCustomBtn.click();
+});
+
+els.modalCopyBtn.onclick = () => {
+  if (state.activePreviewFile) openShareModal(state.activePreviewFile);
 };
 
 els.modalM3uBtn.onclick = () => {
@@ -607,7 +708,10 @@ els.modalM3uBtn.onclick = () => {
 };
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closePreview();
+  if (e.key === "Escape") {
+    closeShareModal();
+    closePreview();
+  }
   if (e.key === "/" && document.activeElement !== els.searchInput) {
     e.preventDefault();
     els.searchInput.focus();

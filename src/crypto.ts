@@ -68,3 +68,28 @@ export async function decryptId(token: string, secret?: string): Promise<string>
   );
   return textDecoder.decode(decrypted);
 }
+
+export async function encryptShareToken(
+  fileId: string,
+  expUnix: number,
+  secret: string
+): Promise<string> {
+  const payload = expUnix > 0 ? `${fileId}|${expUnix}` : fileId;
+  return encryptId(payload, secret);
+}
+
+export async function decryptShareToken(
+  token: string,
+  secret: string
+): Promise<{ fileId: string; exp: number | null }> {
+  const decoded = await decryptId(token, secret);
+  const pipeIdx = decoded.lastIndexOf("|");
+  if (pipeIdx > 0) {
+    const fileId = decoded.slice(0, pipeIdx);
+    const exp = Number(decoded.slice(pipeIdx + 1));
+    if (Number.isFinite(exp) && exp > 0) {
+      return { fileId, exp };
+    }
+  }
+  return { fileId: decoded, exp: null };
+}

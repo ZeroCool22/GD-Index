@@ -582,6 +582,57 @@ body.cyber-bg::before {
   z-index: 200;
 }
 
+.share-card {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 1rem;
+  border: 1px solid rgba(249, 115, 22, 0.25);
+  background: var(--surface-modal);
+  box-shadow: 0 0 40px -12px rgba(249, 115, 22, 0.35);
+  backdrop-filter: blur(24px);
+  overflow: hidden;
+}
+.share-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.share-prompt {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+.share-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.share-opt {
+  flex: 1 1 auto;
+  justify-content: center;
+  text-align: center;
+}
+.share-custom {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(249, 115, 22, 0.15);
+}
+.share-input {
+  width: 84px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  padding: 8px 10px;
+  color: var(--text-main);
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  outline: none;
+}
+.share-input:focus { border-color: var(--orange-500); }
+.share-custom .glass-select { flex: 1; }
+
 .hidden { display: none !important; }
 
 .github-button {

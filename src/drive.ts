@@ -1,4 +1,4 @@
-import { decryptId, encryptId } from "./crypto";
+import { decryptShareToken, encryptId, encryptShareToken } from "./crypto";
 import type { DriveFileItem, DriveFileRaw, DriveRoot, Env } from "./types";
 
 const DRIVE_API = "https://www.googleapis.com/drive/v3";
@@ -35,7 +35,8 @@ export function parseRoots(env: Env): DriveRoot[] {
 export async function resolveId(maybeEncrypted: string, env: Env): Promise<string> {
   if (env.ENCRYPT_IDS === "true" && env.ENCRYPTION_KEY && maybeEncrypted !== "root") {
     try {
-      return await decryptId(maybeEncrypted, env.ENCRYPTION_KEY);
+      const { fileId } = await decryptShareToken(maybeEncrypted, env.ENCRYPTION_KEY);
+      return fileId;
     } catch {
       // Allow raw Google Drive IDs (e.g. root folder IDs or direct links) if decryption fails
       if (/^[a-zA-Z0-9_-]{10,}$/.test(maybeEncrypted)) {
@@ -97,13 +98,18 @@ export async function getAccessToken(env: Env): Promise<string> {
   return tokenCache.accessToken;
 }
 
-async function mapFile(raw: DriveFileRaw, env: Env): Promise<DriveFileItem> {
+async function mapFile(raw: DriveFileRaw, env: Env, shareExp?: number): Promise<DriveFileItem> {
   const isShortcut = raw.mimeType === SHORTCUT_MIME && !!raw.shortcutDetails?.targetId;
   const effectiveId = isShortcut ? raw.shortcutDetails!.targetId : raw.id;
   const effectiveMime = isShortcut ? raw.shortcutDetails!.targetMimeType : raw.mimeType;
 
+  const id =
+    shareExp !== undefined && env.ENCRYPTION_KEY
+      ? await encryptShareToken(effectiveId, shareExp, env.ENCRYPTION_KEY)
+      : await maybeEncryptId(effectiveId, env);
+
   return {
-    id: await maybeEncryptId(effectiveId, env),
+    id,
     name: raw.name,
     mimeType: effectiveMime,
     size: raw.size ? Number(raw.size) : null,
@@ -134,7 +140,8 @@ export async function listFiles(
   env: Env,
   folderId: string,
   pageToken?: string,
-  sort?: string
+  sort?: string,
+  shareExp?: number
 ): Promise<{ files: DriveFileItem[]; nextPageToken: string | null }> {
   const token = await getAccessToken(env);
   const safeId = folderId.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
@@ -159,7 +166,7 @@ export async function listFiles(
   }
 
   const data = (await res.json()) as { files?: DriveFileRaw[]; nextPageToken?: string };
-  const files = await Promise.all((data.files ?? []).map((f) => mapFile(f, env)));
+  const files = await Promise.all((data.files ?? []).map((f) => mapFile(f, env, shareExp)));
 
   return {
     files,

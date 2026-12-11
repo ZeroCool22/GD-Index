@@ -113,6 +113,38 @@
 
   <div id="toast" class="toast hidden"></div>
 
+  <!-- Share Expiration Modal -->
+  <div id="shareModal" class="modal-backdrop hidden">
+    <div class="share-card glass">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="hud-sys-label" id="shareSysLabel">SYS // SHARE LINK TTL</span>
+          <span id="shareFileName" class="modal-title">Archivo</span>
+        </div>
+        <button id="shareCloseBtn" class="icon-btn glass-btn" title="Cerrar (Esc)">&times;</button>
+      </div>
+      <div class="share-body">
+        <p id="sharePrompt" class="share-prompt">Elegí el vencimiento del enlace:</p>
+        <div class="share-options" id="shareOptions">
+          <button class="share-opt primary-btn" data-ttl="3600">1 hora</button>
+          <button class="share-opt primary-btn" data-ttl="7200">2 horas</button>
+          <button class="share-opt glass-btn" data-ttl="86400">24 horas</button>
+          <button class="share-opt glass-btn" data-ttl="604800">7 días</button>
+          <button class="share-opt glass-btn" data-ttl="0">Sin vencimiento</button>
+        </div>
+        <div class="share-custom">
+          <input id="shareCustomVal" type="number" min="1" value="30" class="share-input" />
+          <select id="shareCustomUnit" class="glass-select">
+            <option value="60">Minutos</option>
+            <option value="3600">Horas</option>
+            <option value="86400">Días</option>
+          </select>
+          <button id="shareCustomBtn" class="primary-btn" type="button">Copiar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="/app.js"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 import { checkAuth } from "./auth";
-import { decryptId } from "./crypto";
+import { decryptShareToken, encryptShareToken } from "./crypto";
 import { getFileMeta, listFiles, maybeEncryptId, parseRoots, resolveId, searchFiles, streamFile, streamThumbnail } from "./drive";
-import { renderSharePage } from "./share";
+import { renderExpiredPage, renderFolderSharePage, renderSharePage } from "./share";
 import type { Env } from "./types";
 
 function json(data: unknown, status = 200): Response {
@@ -46,18 +46,45 @@ export default {
         const token = decodeURIComponent(pathname.slice(isShare ? 3 : 4).split("/")[0] || "");
         if (token) {
           try {
-            const fileId = await decryptId(token, env.ENCRYPTION_KEY);
+            const { fileId, exp } = await decryptShareToken(token, env.ENCRYPTION_KEY);
             if (fileId && fileId !== "root") {
+              const qLang = searchParams.get("lang");
+              const lang: "es" | "en" =
+                qLang === "en" || qLang === "es"
+                  ? qLang
+                  : request.headers.get("Accept-Language")?.toLowerCase().startsWith("en")
+                  ? "en"
+                  : "es";
+              if (exp && Math.floor(Date.now() / 1000) > exp) {
+                return isShare
+                  ? renderExpiredPage(env.SITE_NAME || "GD-Index", lang)
+                  : new Response("Link expired", { status: 410 });
+              }
               if (isShare) {
                 const meta = await getFileMeta(env, fileId);
-                const qLang = searchParams.get("lang");
-                const lang: "es" | "en" =
-                  qLang === "en" || qLang === "es"
-                    ? qLang
-                    : request.headers.get("Accept-Language")?.toLowerCase().startsWith("en")
-                    ? "en"
-                    : "es";
-                return renderSharePage(env.SITE_NAME || "GD-Index", url.origin, token, meta, lang);
+                const targetId =
+                  meta.mimeType === "application/vnd.google-apps.shortcut" && meta.shortcutDetails?.targetId
+                    ? meta.shortcutDetails.targetId
+                    : meta.id;
+                const targetMime =
+                  meta.mimeType === "application/vnd.google-apps.shortcut" && meta.shortcutDetails?.targetMimeType
+                    ? meta.shortcutDetails.targetMimeType
+                    : meta.mimeType;
+                if (targetMime === "application/vnd.google-apps.folder") {
+                  const pageToken = searchParams.get("pageToken") || undefined;
+                  const list = await listFiles(env, targetId, pageToken, undefined, exp ?? 0);
+                  return renderFolderSharePage(
+                    env.SITE_NAME || "GD-Index",
+                    url.origin,
+                    token,
+                    meta,
+                    list.files,
+                    list.nextPageToken,
+                    lang,
+                    exp
+                  );
+                }
+                return renderSharePage(env.SITE_NAME || "GD-Index", url.origin, token, meta, lang, exp);
               }
               const download = searchParams.get("download") === "1";
               const exportMime = searchParams.get("export") || undefined;
@@ -103,6 +130,18 @@ export default {
         return json(result);
       }
 
+      if (pathname === "/api/share") {
+        const rawId = searchParams.get("id")?.trim();
+        if (!rawId) return json({ error: "Missing id" }, 400);
+        const fileId = await resolveId(rawId, env);
+        const ttl = Number(searchParams.get("ttl") || "0");
+        const exp = ttl > 0 ? Math.floor(Date.now() / 1000) + Math.floor(ttl) : 0;
+        const token = env.ENCRYPTION_KEY
+          ? await encryptShareToken(fileId, exp, env.ENCRYPTION_KEY)
+          : fileId;
+        return json({ token, exp });
+      }
+
       if (pathname.startsWith("/s/")) {
         const token = decodeURIComponent(pathname.slice(3).split("/")[0] || "");
         const fileId = await resolveId(token, env);
@@ -114,7 +153,37 @@ export default {
             : request.headers.get("Accept-Language")?.toLowerCase().startsWith("en")
             ? "en"
             : "es";
-        return renderSharePage(env.SITE_NAME || "GD-Index", url.origin, token, meta, lang);
+        let exp: number | null = null;
+        if (env.ENCRYPTION_KEY) {
+          try {
+            exp = (await decryptShareToken(token, env.ENCRYPTION_KEY)).exp;
+          } catch {
+            // Raw ID when logged in
+          }
+        }
+        const targetId =
+          meta.mimeType === "application/vnd.google-apps.shortcut" && meta.shortcutDetails?.targetId
+            ? meta.shortcutDetails.targetId
+            : meta.id;
+        const targetMime =
+          meta.mimeType === "application/vnd.google-apps.shortcut" && meta.shortcutDetails?.targetMimeType
+            ? meta.shortcutDetails.targetMimeType
+            : meta.mimeType;
+        if (targetMime === "application/vnd.google-apps.folder") {
+          const pageToken = searchParams.get("pageToken") || undefined;
+          const list = await listFiles(env, targetId, pageToken, undefined, exp ?? 0);
+          return renderFolderSharePage(
+            env.SITE_NAME || "GD-Index",
+            url.origin,
+            token,
+            meta,
+            list.files,
+            list.nextPageToken,
+            lang,
+            exp
+          );
+        }
+        return renderSharePage(env.SITE_NAME || "GD-Index", url.origin, token, meta, lang, exp);
       }
 
       if (pathname.startsWith("/thumb/")) {
