@@ -21,7 +21,8 @@ Modern **Google Drive Index** running 100% serverless on **Cloudflare Workers**,
 - ⚡ **100% Serverless on Cloudflare Workers:** no VPS, no local server running on your PC, free up to 100,000 requests/day.
 - 🔒 **Privacy & Security:**
   - 🔑 Optional **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protecting the index, folders, and search.
-  - 🔐 **AES-GCM Encrypted Share Links (`/s/<token>`):** anyone with a share link can preview or download **only that specific file** without logging in, while remaining blocked from the rest of your Drive.
+  - 🔐 **AES-GCM Encrypted Share Links (`/s/<token>`):** share individual files or **entire folders** (with nested subfolders) isolated from the rest of your Drive, without exposing credentials or requiring login.
+  - ⏳ **Stateless Link Expiration:** set presets (`1h`, `2h`, `24h`, `7d`, `No expiry`) or a **custom duration** (minutes/hours/days) signed inside the AES-GCM token — includes a live countdown timer, info popover, and automatic `410 Gone` cutoff with zero KV/database overhead.
 - 🚀 **Streaming & Downloads:**
   - 🎬 Full `Range` header support (video seeking and multi-connection download managers like IDM/JDownloader/FDM).
   - 🎵 On-the-fly `.m3u` playlist generator to open MKVs with `E-AC-3` / `DTS` audio and multiple audio/subtitle tracks directly in **VLC, MPV, or PotPlayer**.
@@ -114,7 +115,8 @@ It will start on `http://localhost:8787`.
 - ⚡ **100% Serverless en Cloudflare Workers:** sin VPS, sin servidores corriendo en tu PC, gratis hasta 100.000 requests/día.
 - 🔒 **Privacidad y Seguridad:**
   - 🔑 Login opcional con **HTTP Basic Auth** (`REQUIRE_AUTH = "true"`) protegiendo el índice, carpetas y búsqueda.
-  - 🔐 **Links compartidos (`/s/<token>`)** encriptados con **AES-GCM**: quien recibe el link puede previsualizar o descargar **únicamente ese archivo** sin contraseña, pero no puede acceder al resto del Drive.
+  - 🔐 **Links compartidos (`/s/<token>`)** encriptados con **AES-GCM**: compartí archivos individuales o **carpetas enteras** (con subcarpetas) aislados del resto de tu Drive, sin contraseña y sin filtrar credenciales.
+  - ⏳ **Vencimiento de enlaces (100% stateless):** elegí presets (`1h`, `2h`, `24h`, `7d`, `Sin vencimiento`) o un **tiempo personalizado** (minutos/horas/días) firmado dentro del mismo token AES-GCM — incluye cuenta regresiva en vivo, popover informativo (`?`) y corte automático `410 Gone` sin usar KV ni base de datos.
 - 🚀 **Streaming y Descargas:**
   - 🎬 Soporte completo de cabeceras `Range` (adelantar/retroceder videos y compatibilidad con aceleradores como IDM/JDownloader/FDM).
   - 🎵 Generador de playlist `.m3u` al vuelo para abrir MKVs con audio `E-AC-3` / `DTS` y múltiples pistas/subtítulos directo en **VLC, MPV o PotPlayer**.
