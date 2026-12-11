@@ -1,8 +1,15 @@
 import { decryptShareToken, encryptId, encryptShareToken } from "./crypto";
 import type { DriveFileItem, DriveFileRaw, DriveRoot, Env } from "./types";
 
-const DRIVE_API = "https://www.googleapis.com/drive/v3";
-const TOKEN_URL = "https://oauth2.googleapis.com/token";
+const DRIVE_API_DEFAULT = "https://www.googleapis.com/drive/v3";
+const TOKEN_URL_DEFAULT = "https://oauth2.googleapis.com/token";
+// Overridable via env (GOOGLE_API_BASE / GOOGLE_TOKEN_URL) for local testing against mocks.
+function apiBase(env: Env): string {
+  return (env.GOOGLE_API_BASE?.trim() || DRIVE_API_DEFAULT).replace(/\/+$/, "");
+}
+function tokenUrl(env: Env): string {
+  return env.GOOGLE_TOKEN_URL?.trim() || TOKEN_URL_DEFAULT;
+}
 const FOLDER_MIME = "application/vnd.google-apps.folder";
 const SHORTCUT_MIME = "application/vnd.google-apps.shortcut";
 
@@ -78,7 +85,7 @@ export async function getAccessToken(env: Env): Promise<string> {
     grant_type: "refresh_token",
   });
 
-  const res = await fetch(TOKEN_URL, {
+  const res = await fetch(tokenUrl(env), {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: body.toString(),
@@ -156,7 +163,7 @@ export async function listFiles(
   });
   if (pageToken) params.set("pageToken", pageToken);
 
-  const res = await fetch(`${DRIVE_API}/files?${params.toString()}`, {
+  const res = await fetch(`${apiBase(env)}/files?${params.toString()}`, {
     headers: { Authorization: `Bearer ${token}` },
   });
 
@@ -192,7 +199,7 @@ export async function searchFiles(
   });
   if (pageToken) params.set("pageToken", pageToken);
 
-  const res = await fetch(`${DRIVE_API}/files?${params.toString()}`, {
+  const res = await fetch(`${apiBase(env)}/files?${params.toString()}`, {
     headers: { Authorization: `Bearer ${token}` },
   });
 
@@ -217,7 +224,7 @@ export async function getFileMeta(env: Env, fileId: string): Promise<DriveFileRa
     supportsAllDrives: "true",
   });
 
-  const res = await fetch(`${DRIVE_API}/files/${encodeURIComponent(fileId)}?${params.toString()}`, {
+  const res = await fetch(`${apiBase(env)}/files/${encodeURIComponent(fileId)}?${params.toString()}`, {
     headers: { Authorization: `Bearer ${token}` },
   });
 
@@ -289,14 +296,14 @@ export async function streamFile(
 
   if (exportMime || targetMime.startsWith("application/vnd.google-apps.")) {
     const mime = exportMime || "application/pdf";
-    upstreamUrl = `${DRIVE_API}/files/${encodeURIComponent(targetId)}/export?mimeType=${encodeURIComponent(mime)}`;
+    upstreamUrl = `${apiBase(env)}/files/${encodeURIComponent(targetId)}/export?mimeType=${encodeURIComponent(mime)}`;
     const ext = EXPORT_EXT[mime] ?? "";
     if (ext && !filename.toLowerCase().endsWith(ext)) {
       filename += ext;
     }
   } else {
     const allowAbuse = env.ALLOW_ABUSE_DOWNLOAD !== "false" ? "true" : "false";
-    upstreamUrl = `${DRIVE_API}/files/${encodeURIComponent(targetId)}?alt=media&supportsAllDrives=true&acknowledgeAbuse=${allowAbuse}`;
+    upstreamUrl = `${apiBase(env)}/files/${encodeURIComponent(targetId)}?alt=media&supportsAllDrives=true&acknowledgeAbuse=${allowAbuse}`;
   }
 
   const upstreamHeaders = new Headers({

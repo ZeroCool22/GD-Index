@@ -161,6 +161,9 @@ export default {
             // Raw ID when logged in
           }
         }
+        // Design note: expiry is enforced ONLY on the unauthenticated (public)
+        // branch above. A logged-in admin owns the whole Drive, so expired share
+        // links keep working for them by intent (no 410 here).
         const targetId =
           meta.mimeType === "application/vnd.google-apps.shortcut" && meta.shortcutDetails?.targetId
             ? meta.shortcutDetails.targetId
@@ -193,6 +196,8 @@ export default {
       }
 
       if (pathname.startsWith("/dl/")) {
+        // Design note: same as /s/ — expiry cutoff lives on the unauthenticated
+        // branch above; logged-in admins bypass it by intent.
         const token = decodeURIComponent(pathname.slice(4).split("/")[0]);
         const fileId = await resolveId(token, env);
         const download = searchParams.get("download") === "1";

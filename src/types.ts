@@ -9,6 +9,9 @@ export interface Env {
   GOOGLE_CLIENT_ID: string;
   GOOGLE_CLIENT_SECRET: string;
   GOOGLE_REFRESH_TOKEN: string;
+  // Optional overrides for local testing against mock Google endpoints.
+  GOOGLE_API_BASE?: string;
+  GOOGLE_TOKEN_URL?: string;
   ENCRYPTION_KEY?: string;
   AUTH_USERS?: string;
 }

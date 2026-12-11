@@ -5,3 +5,7 @@ node_modules/
 dist/
 *.log
 .DS_Store
+probe/
+video/
+CAMBIOS-*.md
+gd-index-promo.mp4
